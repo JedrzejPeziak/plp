@@ -1,3 +1,7 @@
 theme: jekyll-theme-minimal
 title: Poznańska Liga Paupera
-description: Bookmark this to keep an eye on my project updates!
+description: Informacje o rozgrywkach, wynikach i życiu ligi.
+lang: pl
+baseurl: /plp
+exclude:
+  - _site

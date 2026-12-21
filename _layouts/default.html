@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="{{ site.lang | default: 'pl' }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#153554">
+    <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+    {% seo %}
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Przejdź do treści</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="{{ '/' | relative_url }}" aria-label="Poznańska Liga Paupera - strona główna">
+          <img class="brand-mark" src="{{ '/assets/images/logo.png' | relative_url }}" alt="">
+          <span class="brand-name">Poznańska Liga Paupera</span>
+        </a>
+        <nav class="site-nav" aria-label="Nawigacja główna">
+          <a href="{{ '/' | relative_url }}">Home</a>
+          <a href="{{ '/standings/' | relative_url }}">Standings</a>
+          <a href="{{ '/history/' | relative_url }}">History</a>
+          <a href="{{ '/schedule/' | relative_url }}">Schedule</a>
+          <a href="{{ '/information/' | relative_url }}">Information</a>
+          <a class="nav-test" href="{{ '/test-page/' | relative_url }}">Test Page</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" class="site-main">
+      {{ content }}
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span>Poznańska Liga Paupera</span>
+        <a href="https://www.facebook.com/profile.php?id=61553498927336" target="_blank" rel="noopener noreferrer">Facebook</a>
+      </div>
+    </footer>
+  </body>
+</html>
