@@ -5,3 +5,12 @@ lang: pl
 baseurl: /plp
 exclude:
   - _site
+collections:
+  seasons:
+    output: true
+defaults:
+  - scope:
+      path: ""
+      type: seasons
+    values:
+      layout: season

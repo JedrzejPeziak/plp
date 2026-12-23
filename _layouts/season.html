@@ -1,0 +1,251 @@
+---
+layout: default
+---
+
+<article class="content-section season-archive" aria-labelledby="season-title">
+  <a class="season-back-link" href="{{ '/history/' | relative_url }}">← All seasons</a>
+  <div class="section-heading">
+    <p class="section-kicker">{% if page.current %}Current season{% else %}Season archive{% endif %}</p>
+    <h1 id="season-title">{{ page.name }} {{ page.year }}</h1>
+    <p>Season archive for the Poznań Pauper League.</p>
+  </div>
+  {% if page.photos %}
+    {% if page.photos_note %}
+      <p class="archive-note">{{ page.photos_note }}</p>
+    {% endif %}
+    <section class="season-photo-gallery" aria-labelledby="season-photo-gallery-title">
+      <h2 id="season-photo-gallery-title" class="season-section-title">Photos</h2>
+      <div class="season-photo-grid">
+        {% for photo in page.photos %}
+          <a href="{{ photo.src | relative_url }}" target="_blank" rel="noopener noreferrer">
+            <img src="{{ photo.src | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async">
+          </a>
+        {% endfor %}
+      </div>
+    </section>
+  {% endif %}
+  {% if page.show_placement_carousel %}
+    <section class="placement-carousel" aria-labelledby="placement-carousel-title">
+      <div class="placement-carousel-heading">
+        <h2 id="placement-carousel-title">Decklists</h2>
+        <div class="placement-carousel-controls">
+          <button type="button" data-carousel-direction="-1" aria-label="Previous places" disabled>←</button>
+          <button type="button" data-carousel-direction="1" aria-label="Next places">→</button>
+        </div>
+      </div>
+      <ol class="placement-carousel-track" aria-label="Decklist places">
+        {% for place in (1..8) %}
+          <li class="placement-carousel-slide">
+            {% assign top_label = "Top 8" %}
+            {% if place == 1 %}
+              {% assign top_label = "Top 1" %}
+            {% elsif place == 2 %}
+              {% assign top_label = "Top 2" %}
+            {% elsif place <= 4 %}
+              {% assign top_label = "Top 4" %}
+            {% endif %}
+            <article aria-label="{{ top_label }}">
+              {% assign slide_player = "" %}
+              {% assign slide_deck_name = "" %}
+              {% assign slide_result = "" %}
+              {% assign slide_deck = "" %}
+              {% assign slide_sideboard = "" %}
+              {% if place == 1 %}
+                {% assign slide_player = page.first_place_player %}
+                {% assign slide_deck_name = page.first_place_deck_name %}
+                {% assign slide_result = page.first_place_result %}
+                {% assign slide_deck = page.main_deck %}
+                {% assign slide_sideboard = page.sideboard %}
+              {% elsif place == 2 %}
+                {% assign slide_player = page.second_place_player %}
+                {% assign slide_deck_name = page.second_place_deck_name %}
+                {% assign slide_result = page.second_place_result %}
+                {% assign slide_deck = page.second_deck %}
+                {% assign slide_sideboard = page.second_sideboard %}
+              {% elsif place == 3 %}
+                {% assign slide_player = page.third_place_player %}
+                {% assign slide_deck_name = page.third_place_deck_name %}
+                {% assign slide_result = page.third_place_result %}
+                {% assign slide_deck = page.third_deck %}
+                {% assign slide_sideboard = page.third_sideboard %}
+              {% elsif place == 4 %}
+                {% assign slide_player = page.fourth_place_player %}
+                {% assign slide_deck_name = page.fourth_place_deck_name %}
+                {% assign slide_result = page.fourth_place_result %}
+                {% assign slide_deck = page.fourth_deck %}
+                {% assign slide_sideboard = page.fourth_sideboard %}
+              {% elsif place == 5 %}
+                {% assign slide_player = page.fifth_place_player %}
+                {% assign slide_deck_name = page.fifth_place_deck_name %}
+                {% assign slide_result = page.fifth_place_result %}
+                {% assign slide_deck = page.fifth_deck %}
+                {% assign slide_sideboard = page.fifth_sideboard %}
+              {% elsif place == 6 %}
+                {% assign slide_player = page.sixth_place_player %}
+                {% assign slide_deck_name = page.sixth_place_deck_name %}
+                {% assign slide_result = page.sixth_place_result %}
+                {% assign slide_deck = page.sixth_deck %}
+                {% assign slide_sideboard = page.sixth_sideboard %}
+              {% elsif place == 7 %}
+                {% assign slide_player = page.seventh_place_player %}
+                {% assign slide_deck_name = page.seventh_place_deck_name %}
+                {% assign slide_result = page.seventh_place_result %}
+                {% assign slide_deck = page.seventh_deck %}
+                {% assign slide_sideboard = page.seventh_sideboard %}
+              {% elsif place == 8 %}
+                {% assign slide_player = page.eighth_place_player %}
+                {% assign slide_deck_name = page.eighth_place_deck_name %}
+                {% assign slide_result = page.eighth_place_result %}
+                {% assign slide_deck = page.eighth_deck %}
+                {% assign slide_sideboard = page.eighth_sideboard %}
+              {% endif %}
+              <h3>
+                {{ top_label }}
+                {% if place == 1 %}
+                  <svg class="placement-crown" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 7l4.6 3.4L12 3l4.4 7.4L21 7l-1.6 11H4.6L3 7Z" />
+                    <path d="M5 21h14" />
+                  </svg>
+                {% endif %}
+              </h3>
+              {% if slide_deck != "" %}
+                {% if slide_player != "" %}
+                  <p class="placement-player">{{ slide_player }}</p>
+                {% endif %}
+                {% if slide_deck_name != "" %}
+                  <p class="placement-deck-name">{{ slide_deck_name }}</p>
+                {% endif %}
+                {% if slide_result != "" %}
+                  <p class="placement-result">{{ slide_result }}</p>
+                {% endif %}
+                <details class="placement-deck">
+                  <summary>Show deck list</summary>
+                  <h4>Deck</h4>
+                  <ul>
+                    {% for card in slide_deck %}
+                      <li>
+                        <span class="placement-card-count">{{ card.count }}x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q={{ card.name | uri_escape }}"
+                          data-card-name="{{ card.name | escape }}"
+                          data-card-image="https://api.scryfall.com/cards/named?exact={{ card.name | uri_escape }}&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">{{ card.name }}</a>
+                      </li>
+                    {% endfor %}
+                  </ul>
+                  <h4>Sideboard</h4>
+                  <ul>
+                    {% for card in slide_sideboard %}
+                      <li>
+                        <span class="placement-card-count">{{ card.count }}x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q={{ card.name | uri_escape }}"
+                          data-card-name="{{ card.name | escape }}"
+                          data-card-image="https://api.scryfall.com/cards/named?exact={{ card.name | uri_escape }}&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">{{ card.name }}</a>
+                      </li>
+                    {% endfor %}
+                  </ul>
+                </details>
+              {% else %}
+                <p>Lorem ipsum</p>
+              {% endif %}
+            </article>
+          </li>
+        {% endfor %}
+      </ol>
+      <div class="card-image-preview" id="card-image-preview" aria-hidden="true">
+        <img alt="">
+      </div>
+    </section>
+    <script>
+      document.querySelectorAll(".placement-carousel").forEach(function (carousel) {
+        var track = carousel.querySelector(".placement-carousel-track");
+        var buttons = carousel.querySelectorAll("[data-carousel-direction]");
+        var preview = carousel.querySelector(".card-image-preview");
+        var previewImage = preview.querySelector("img");
+
+        function updateButtons() {
+          buttons.forEach(function (button) {
+            var direction = Number(button.dataset.carouselDirection);
+            button.disabled = direction < 0
+              ? track.scrollLeft <= 1
+              : track.scrollLeft + track.clientWidth >= track.scrollWidth - 1;
+          });
+        }
+
+        buttons.forEach(function (button) {
+          button.addEventListener("click", function () {
+            var slide = track.querySelector(".placement-carousel-slide");
+            var gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+            track.scrollBy({
+              left: Number(button.dataset.carouselDirection) * (slide.offsetWidth + gap)
+            });
+          });
+        });
+
+        track.addEventListener("scroll", updateButtons);
+        window.addEventListener("resize", updateButtons);
+        updateButtons();
+
+        function showCardPreview(link) {
+          if (previewImage.dataset.cardImage !== link.dataset.cardImage) {
+            previewImage.dataset.cardImage = link.dataset.cardImage;
+            previewImage.src = link.dataset.cardImage;
+          }
+          previewImage.alt = link.dataset.cardName;
+          preview.style.display = "block";
+          preview.setAttribute("aria-hidden", "false");
+
+          var bounds = link.getBoundingClientRect();
+          var left = bounds.right + 12;
+          if (left + preview.offsetWidth > window.innerWidth) {
+            left = bounds.left - preview.offsetWidth - 12;
+          }
+          preview.style.left = Math.max(8, Math.min(left, window.innerWidth - preview.offsetWidth - 8)) + "px";
+          preview.style.top = Math.max(8, Math.min(bounds.top, window.innerHeight - preview.offsetHeight - 8)) + "px";
+        }
+
+        function hideCardPreview() {
+          preview.style.display = "none";
+          preview.setAttribute("aria-hidden", "true");
+        }
+
+        carousel.querySelectorAll(".scryfall-card-link").forEach(function (link) {
+          link.addEventListener("mouseenter", function () {
+            showCardPreview(link);
+          });
+          link.addEventListener("mouseleave", hideCardPreview);
+          link.addEventListener("focus", function () {
+            showCardPreview(link);
+          });
+          link.addEventListener("blur", hideCardPreview);
+        });
+      });
+    </script>
+  {% endif %}
+  {% if page.archive_note %}
+    <p class="archive-note">{{ page.archive_note }}</p>
+  {% endif %}
+  {% if page.archive_milestone %}
+    <p class="archive-note">{{ page.archive_milestone }}</p>
+  {% endif %}
+  {% if page.spreadsheet_url %}
+    <h2 class="season-section-title">League scores</h2>
+    <div class="spreadsheet-wrapper">
+      <iframe
+        class="spreadsheet-frame"
+        src="{{ page.spreadsheet_url }}"
+        title="{{ page.name }} {{ page.year }} season archive spreadsheet"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+    </div>
+  {% else %}
+    <p class="empty-state">Archive details for this season have not been added yet.</p>
+  {% endif %}
+</article>

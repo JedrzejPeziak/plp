@@ -111,10 +111,6 @@ a {
   color: var(--yellow);
 }
 
-.site-nav .nav-test {
-  border: 1px solid #607c96;
-}
-
 .site-main {
   flex: 1;
   width: min(820px, calc(100% - 40px));
@@ -136,8 +132,7 @@ a {
 
 .hero h1,
 .section-heading h1,
-.section-heading h2,
-.test-page h1 {
+.section-heading h2 {
   margin: 0;
   font-family: "Barlow Condensed", sans-serif;
   font-weight: 700;
@@ -205,8 +200,7 @@ a {
 }
 
 .section-heading h2,
-.section-heading h1,
-.test-page h1 {
+.section-heading h1 {
   font-size: 48px;
 }
 
@@ -222,6 +216,287 @@ a {
   border-left: 4px solid var(--yellow);
   background: var(--white);
   color: var(--muted);
+}
+
+.season-timeline {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.season-timeline-item {
+  position: relative;
+  min-height: 82px;
+  padding: 0 0 18px 34px;
+  border-left: 2px solid var(--line);
+}
+
+.season-timeline-item::before {
+  position: absolute;
+  top: 18px;
+  left: -7px;
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--blue);
+  border-radius: 50%;
+  background: var(--paper);
+  content: "";
+}
+
+.season-timeline-item.is-current {
+  border-left-color: var(--yellow);
+}
+
+.season-timeline-item.is-current::before {
+  border-color: var(--ink);
+  background: var(--yellow);
+}
+
+.season-card {
+  display: flex;
+  min-height: 64px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 18px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  text-decoration: none;
+  transition: border-color 150ms ease, transform 150ms ease;
+}
+
+.season-card:hover,
+.season-card:focus-visible {
+  transform: translateX(3px);
+  border-color: var(--blue);
+}
+
+.is-current .season-card {
+  border-color: var(--yellow);
+  box-shadow: inset 4px 0 0 var(--yellow);
+}
+
+.season-card-period {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.season-card-link,
+.season-card-badge {
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.season-card-badge {
+  padding: 5px 9px;
+  background: var(--yellow);
+  color: var(--ink);
+  text-transform: uppercase;
+}
+
+.season-archive {
+  border-top: 0;
+}
+
+.season-back-link {
+  display: inline-block;
+  margin-bottom: 28px;
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 700;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.placement-carousel {
+  margin: 32px 0;
+}
+
+.season-section-title {
+  margin: 32px 0 16px;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 30px;
+}
+
+.season-photo-gallery {
+  margin: 32px 0;
+}
+
+.season-photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.season-photo-grid a {
+  display: block;
+  padding: 8px;
+  border: 1px solid var(--line);
+  background: var(--white);
+}
+
+.season-photo-grid img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+}
+
+.placement-carousel-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+}
+
+.placement-carousel-heading h2 {
+  margin: 0;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 30px;
+}
+
+.placement-carousel-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.placement-carousel-controls button {
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  color: var(--ink);
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.placement-carousel-controls button:hover:not(:disabled),
+.placement-carousel-controls button:focus-visible {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: var(--white);
+}
+
+.placement-carousel-controls button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
+.placement-carousel-track {
+  display: flex;
+  gap: 14px;
+  overflow-x: auto;
+  padding: 2px 2px 14px;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  list-style: none;
+}
+
+.placement-carousel-slide {
+  flex: 0 0 min(260px, 82%);
+  scroll-snap-align: start;
+}
+
+.placement-carousel-slide article {
+  min-height: 150px;
+  padding: 20px;
+  border: 1px solid var(--line);
+  background: var(--white);
+}
+
+.placement-carousel-slide h3 {
+  margin: 0;
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 25px;
+}
+
+.placement-crown {
+  width: 16px;
+  height: 16px;
+  margin-left: 4px;
+  fill: #c69200;
+  stroke: #c69200;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.5;
+  vertical-align: 1px;
+}
+
+.placement-carousel-slide p {
+  margin: 12px 0 0;
+  color: var(--muted);
+}
+
+.placement-carousel-slide .placement-deck-name {
+  margin-top: 2px;
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.placement-carousel-slide .placement-result {
+  margin-top: 2px;
+  font-size: 12px;
+}
+
+.placement-deck {
+  margin-top: 12px;
+}
+
+.placement-deck summary {
+  color: var(--blue);
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.placement-deck h4 {
+  margin: 16px 0 6px;
+  font-size: 13px;
+}
+
+.placement-deck ul {
+  max-height: 280px;
+  margin: 0;
+  overflow-y: auto;
+  padding: 0;
+  list-style: none;
+}
+
+.placement-deck li {
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.placement-card-count {
+  display: inline-block;
+  min-width: 28px;
+  color: var(--muted);
+}
+
+.scryfall-card-link {
+  text-underline-offset: 2px;
+}
+
+.card-image-preview {
+  position: fixed;
+  z-index: 5;
+  display: none;
+  width: 220px;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 8px 28px rgb(21 53 84 / 30%);
+  pointer-events: none;
+}
+
+.card-image-preview img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 63 / 88;
+  border-radius: inherit;
+  object-fit: cover;
 }
 
 .schedule-list {
@@ -317,18 +592,6 @@ a {
   text-underline-offset: 4px;
 }
 
-.test-page {
-  max-width: 720px;
-  padding: 76px 0 110px;
-}
-
-.test-page .eyebrow {
-  margin-bottom: 18px;
-}
-
-.test-page p {
-  color: var(--muted);
-}
 
 .spreadsheet-wrapper {
   width: 100%;
@@ -397,6 +660,10 @@ a {
   .spreadsheet-frame {
     height: 620px;
   }
+
+  .season-photo-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 480px) {
@@ -415,13 +682,25 @@ a {
   }
 
   .section-heading h2,
-  .test-page h1 {
+  .section-heading h1 {
     font-size: 40px;
+  }
+
+  .season-photo-grid {
+    grid-template-columns: 1fr;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   html {
+    scroll-behavior: auto;
+  }
+
+  .season-card {
+    transition: none;
+  }
+
+  .placement-carousel-track {
     scroll-behavior: auto;
   }
 }
