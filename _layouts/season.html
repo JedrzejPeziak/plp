@@ -17,9 +17,14 @@ layout: default
       <h2 id="season-photo-gallery-title" class="season-section-title">Photos</h2>
       <div class="season-photo-grid">
         {% for photo in page.photos %}
-          <a href="{{ photo.src | relative_url }}" target="_blank" rel="noopener noreferrer">
-            <img src="{{ photo.src | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async">
-          </a>
+          <figure class="season-photo">
+            <a href="{{ photo.src | relative_url }}" target="_blank" rel="noopener noreferrer">
+              <img src="{{ photo.src | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async">
+            </a>
+            {% if photo.caption %}
+              <figcaption>{{ photo.caption }}</figcaption>
+            {% endif %}
+          </figure>
         {% endfor %}
       </div>
     </section>
@@ -228,11 +233,12 @@ layout: default
       });
     </script>
   {% endif %}
-  {% if page.archive_note %}
-    <p class="archive-note">{{ page.archive_note }}</p>
-  {% endif %}
-  {% if page.archive_milestone %}
-    <p class="archive-note">{{ page.archive_milestone }}</p>
+  {% if page.archive_note or page.archive_milestone %}
+    <p class="archive-note">
+      {% if page.archive_note %}{{ page.archive_note }}{% endif %}
+      {% if page.archive_note and page.archive_milestone %}<br>{% endif %}
+      {% if page.archive_milestone %}{{ page.archive_milestone }}{% endif %}
+    </p>
   {% endif %}
   {% if page.spreadsheet_url %}
     <h2 class="season-section-title">League scores</h2>

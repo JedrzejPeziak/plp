@@ -218,6 +218,16 @@ a {
   color: var(--muted);
 }
 
+.archive-note {
+  margin: 24px 0;
+  padding: 16px 18px;
+  border: 1px solid #e2b800;
+  border-left: 5px solid var(--yellow);
+  background: #fff8cf;
+  color: var(--ink);
+  font-weight: 700;
+}
+
 .season-timeline {
   margin: 0;
   padding: 0;
@@ -329,11 +339,15 @@ a {
   gap: 16px;
 }
 
-.season-photo-grid a {
-  display: block;
-  padding: 8px;
+.season-photo-grid figure {
+  margin: 0;
   border: 1px solid var(--line);
   background: var(--white);
+}
+
+.season-photo-grid figure a {
+  display: block;
+  padding: 8px;
 }
 
 .season-photo-grid img {
@@ -341,6 +355,14 @@ a {
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: contain;
+}
+
+.season-photo-grid figcaption {
+  padding: 10px 12px 12px;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
 }
 
 .placement-carousel-heading {
