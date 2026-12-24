@@ -331,10 +331,62 @@ a {
   margin: 32px 0;
 }
 
+.season-photo-gallery-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.season-photo-gallery-heading .season-section-title {
+  margin-top: 0;
+}
+
+.season-photo-carousel-controls {
+  display: flex;
+  gap: 8px;
+}
+
+.season-photo-carousel-controls button {
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  color: var(--ink);
+  cursor: pointer;
+  font-size: 20px;
+}
+
+.season-photo-carousel-controls button:hover:not(:disabled),
+.season-photo-carousel-controls button:focus-visible {
+  border-color: var(--blue);
+  background: var(--blue);
+  color: var(--white);
+}
+
+.season-photo-carousel-controls button:disabled {
+  cursor: not-allowed;
+  opacity: 0.45;
+}
+
 .season-photo-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
+}
+
+.season-photo-carousel-track {
+  display: flex;
+  gap: 16px;
+  overflow-x: auto;
+  padding: 2px 2px 14px;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+}
+
+.season-photo-carousel-slide {
+  flex: 0 0 100%;
+  scroll-snap-align: start;
 }
 
 .season-photo-grid figure {
@@ -343,9 +395,27 @@ a {
   background: var(--white);
 }
 
+.season-photo-carousel-slide {
+  margin: 0;
+  border: 1px solid var(--line);
+  background: var(--white);
+}
+
+.season-photo-carousel-slide a {
+  display: block;
+  padding: 8px;
+}
+
 .season-photo-grid figure a {
   display: block;
   padding: 8px;
+}
+
+.season-photo-carousel-slide img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4/3;
+  object-fit: contain;
 }
 
 .season-photo-grid img {
@@ -356,6 +426,14 @@ a {
 }
 
 .season-photo-grid figcaption {
+  padding: 10px 12px 12px;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.season-photo-carousel-slide figcaption {
   padding: 10px 12px 12px;
   color: var(--ink);
   font-size: 14px;
@@ -705,6 +783,9 @@ a {
     transition: none;
   }
   .placement-carousel-track {
+    scroll-behavior: auto;
+  }
+  .season-photo-carousel-track {
     scroll-behavior: auto;
   }
 }

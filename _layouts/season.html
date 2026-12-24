@@ -11,13 +11,23 @@ layout: default
   </div>
   {% if page.photos %}
     {% if page.photos_note %}
-      <p class="archive-note">{{ page.photos_note }}</p>
+      <p class="archive-note">{{ page.photos_note | newline_to_br }}</p>
     {% endif %}
     <section class="season-photo-gallery" aria-labelledby="season-photo-gallery-title">
-      <h2 id="season-photo-gallery-title" class="season-section-title">Photos</h2>
-      <div class="season-photo-grid">
+      {% if page.show_photo_carousel %}
+        <div class="season-photo-gallery-heading">
+          <h2 id="season-photo-gallery-title" class="season-section-title">Photos</h2>
+          <div class="season-photo-carousel-controls">
+            <button type="button" data-photo-carousel-direction="-1" aria-label="Previous photo" disabled>←</button>
+            <button type="button" data-photo-carousel-direction="1" aria-label="Next photo">→</button>
+          </div>
+        </div>
+      {% else %}
+        <h2 id="season-photo-gallery-title" class="season-section-title">Photos</h2>
+      {% endif %}
+      <div class="{% if page.show_photo_carousel %}season-photo-carousel-track{% else %}season-photo-grid{% endif %}"{% if page.show_photo_carousel %} aria-label="Season photos"{% endif %}>
         {% for photo in page.photos %}
-          <figure class="season-photo">
+          <figure class="season-photo{% if page.show_photo_carousel %} season-photo-carousel-slide{% endif %}">
             <a href="{{ photo.src | relative_url }}" target="_blank" rel="noopener noreferrer">
               <img src="{{ photo.src | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async">
             </a>
@@ -28,6 +38,36 @@ layout: default
         {% endfor %}
       </div>
     </section>
+    {% if page.show_photo_carousel %}
+      <script>
+        document.querySelectorAll(".season-photo-gallery").forEach(function (gallery) {
+          var track = gallery.querySelector(".season-photo-carousel-track");
+          var buttons = gallery.querySelectorAll("[data-photo-carousel-direction]");
+
+          function updateButtons() {
+            buttons.forEach(function (button) {
+              var direction = Number(button.dataset.photoCarouselDirection);
+              button.disabled = direction < 0
+                ? track.scrollLeft <= 1
+                : track.scrollLeft + track.clientWidth >= track.scrollWidth - 1;
+            });
+          }
+
+          buttons.forEach(function (button) {
+            button.addEventListener("click", function () {
+              var slide = track.querySelector(".season-photo-carousel-slide");
+              track.scrollBy({
+                left: Number(button.dataset.photoCarouselDirection) * slide.offsetWidth
+              });
+            });
+          });
+
+          track.addEventListener("scroll", updateButtons);
+          window.addEventListener("resize", updateButtons);
+          updateButtons();
+        });
+      </script>
+    {% endif %}
   {% endif %}
   {% if page.show_placement_carousel %}
     <section class="placement-carousel" aria-labelledby="placement-carousel-title">

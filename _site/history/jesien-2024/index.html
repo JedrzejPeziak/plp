@@ -12,14 +12,16 @@
 <meta property="og:locale" content="pl" />
 <meta name="description" content="Informacje o rozgrywkach, wynikach i życiu ligi." />
 <meta name="twitter:description" property="og:description" content="Informacje o rozgrywkach, wynikach i życiu ligi." />
+<link rel="canonical" href="http://localhost:4000/plp/history/jesien-2024/" />
+<meta property="og:url" content="http://localhost:4000/plp/history/jesien-2024/" />
 <meta property="og:site_name" content="Poznańska Liga Paupera" />
 <meta property="og:type" content="article" />
-<meta property="article:published_time" content="2026-12-24T15:14:57+01:00" />
-<meta property="article:modified_time" content="2026-12-24T15:14:57+01:00" />
+<meta property="article:published_time" content="2026-12-24T16:05:07+01:00" />
+<meta property="article:modified_time" content="2026-12-24T16:05:07+01:00" />
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="Autumn 2024" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-12-24T15:14:57+01:00","datePublished":"2026-12-24T15:14:57+01:00","description":"Informacje o rozgrywkach, wynikach i życiu ligi.","headline":"Autumn 2024","mainEntityOfPage":{"@type":"WebPage","@id":"/plp/history/jesien-2024/"},"url":"/plp/history/jesien-2024/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-12-24T16:05:07+01:00","datePublished":"2026-12-24T16:05:07+01:00","description":"Informacje o rozgrywkach, wynikach i życiu ligi.","headline":"Autumn 2024","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/plp/history/jesien-2024/"},"url":"http://localhost:4000/plp/history/jesien-2024/"}</script>
 <!-- End Jekyll SEO tag -->
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -54,10 +56,2923 @@
     <p>Season archive for the Poznań Pauper League.</p>
   </div>
   
+    
+      <p class="archive-note">This season, we switched the finals to be played in a double-elimination format to reduce randomness and reward good play even more.<br />
+<br />
+We also started awarding commemorative tokens to the winners.</p>
+    
+    <section class="season-photo-gallery" aria-labelledby="season-photo-gallery-title">
+      
+        <div class="season-photo-gallery-heading">
+          <h2 id="season-photo-gallery-title" class="season-section-title">Photos</h2>
+          <div class="season-photo-carousel-controls">
+            <button type="button" data-photo-carousel-direction="-1" aria-label="Previous photo" disabled>←</button>
+            <button type="button" data-photo-carousel-direction="1" aria-label="Next photo">→</button>
+          </div>
+        </div>
+      
+      <div class="season-photo-carousel-track" aria-label="Season photos">
+        
+          <figure class="season-photo season-photo-carousel-slide">
+            <a href="/plp/assets/images/seasons/autumn-2024/jesien2024_1.jpg" target="_blank" rel="noopener noreferrer">
+              <img src="/plp/assets/images/seasons/autumn-2024/jesien2024_1.jpg" alt="Champion" loading="lazy" decoding="async">
+            </a>
+            
+              <figcaption>Champion</figcaption>
+            
+          </figure>
+        
+          <figure class="season-photo season-photo-carousel-slide">
+            <a href="/plp/assets/images/seasons/autumn-2024/jesien2024_2.jpg" target="_blank" rel="noopener noreferrer">
+              <img src="/plp/assets/images/seasons/autumn-2024/jesien2024_2.jpg" alt="Top 8" loading="lazy" decoding="async">
+            </a>
+            
+              <figcaption>Top 8 + Judge</figcaption>
+            
+          </figure>
+        
+          <figure class="season-photo season-photo-carousel-slide">
+            <a href="/plp/assets/images/seasons/autumn-2024/jesien2024_3.jpg" target="_blank" rel="noopener noreferrer">
+              <img src="/plp/assets/images/seasons/autumn-2024/jesien2024_3.jpg" alt="Final round" loading="lazy" decoding="async">
+            </a>
+            
+              <figcaption>Commemorative token</figcaption>
+            
+          </figure>
+        
+          <figure class="season-photo season-photo-carousel-slide">
+            <a href="/plp/assets/images/seasons/autumn-2024/jesien2024_4.jpg" target="_blank" rel="noopener noreferrer">
+              <img src="/plp/assets/images/seasons/autumn-2024/jesien2024_4.jpg" alt="Autumn 2024 elimination bracket and match results" loading="lazy" decoding="async">
+            </a>
+            
+              <figcaption>Elimination bracket</figcaption>
+            
+          </figure>
+        
+      </div>
+    </section>
+    
+      <script>
+        document.querySelectorAll(".season-photo-gallery").forEach(function (gallery) {
+          var track = gallery.querySelector(".season-photo-carousel-track");
+          var buttons = gallery.querySelectorAll("[data-photo-carousel-direction]");
+
+          function updateButtons() {
+            buttons.forEach(function (button) {
+              var direction = Number(button.dataset.photoCarouselDirection);
+              button.disabled = direction < 0
+                ? track.scrollLeft <= 1
+                : track.scrollLeft + track.clientWidth >= track.scrollWidth - 1;
+            });
+          }
+
+          buttons.forEach(function (button) {
+            button.addEventListener("click", function () {
+              var slide = track.querySelector(".season-photo-carousel-slide");
+              track.scrollBy({
+                left: Number(button.dataset.photoCarouselDirection) * slide.offsetWidth
+              });
+            });
+          });
+
+          track.addEventListener("scroll", updateButtons);
+          window.addEventListener("resize", updateButtons);
+          updateButtons();
+        });
+      </script>
+    
+  
+  
+    <section class="placement-carousel" aria-labelledby="placement-carousel-title">
+      <div class="placement-carousel-heading">
+        <h2 id="placement-carousel-title">Decklists</h2>
+        <div class="placement-carousel-controls">
+          <button type="button" data-carousel-direction="-1" aria-label="Previous places" disabled>←</button>
+          <button type="button" data-carousel-direction="1" aria-label="Next places">→</button>
+        </div>
+      </div>
+      <ol class="placement-carousel-track" aria-label="Decklist places">
+        
+          <li class="placement-carousel-slide">
+            
+            
+            <article aria-label="Top 1">
+              
+              
+              
+              
+              
+              
+              <h3>
+                Top 1
+                
+                  <svg class="placement-crown" viewBox="0 0 24 24" aria-hidden="true">
+                    <path d="M3 7l4.6 3.4L12 3l4.4 7.4L21 7l-1.6 11H4.6L3 7Z" />
+                    <path d="M5 21h14" />
+                  </svg>
+                
+              </h3>
+              
+                
+                  <p class="placement-player">Maksymilian Grabarczyk</p>
+                
+                
+                  <p class="placement-deck-name">Grixis Affinity</p>
+                
+                
+                  <p class="placement-result">4-0</p>
+                
+                <details class="placement-deck">
+                  <summary>Show deck list</summary>
+                  <h4>Deck</h4>
+                  <ul>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Kenku%20Artificer"
+                          data-card-name="Kenku Artificer"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Kenku%20Artificer&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Kenku Artificer</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Krark-Clan%20Shaman"
+                          data-card-name="Krark-Clan Shaman"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Krark-Clan%20Shaman&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Krark-Clan Shaman</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Myr%20Enforcer"
+                          data-card-name="Myr Enforcer"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Myr%20Enforcer&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Myr Enforcer</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Refurbished%20Familiar"
+                          data-card-name="Refurbished Familiar"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Refurbished%20Familiar&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Refurbished Familiar</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Blood%20Fountain"
+                          data-card-name="Blood Fountain"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Blood%20Fountain&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Blood Fountain</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Chromatic%20Star"
+                          data-card-name="Chromatic Star"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Chromatic%20Star&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Chromatic Star</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Ichor%20Wellspring"
+                          data-card-name="Ichor Wellspring"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Ichor%20Wellspring&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Ichor Wellspring</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Nihil%20Spellbomb"
+                          data-card-name="Nihil Spellbomb"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Nihil%20Spellbomb&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Nihil Spellbomb</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Cast%20Down"
+                          data-card-name="Cast Down"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Cast%20Down&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Cast Down</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Deadly%20Dispute"
+                          data-card-name="Deadly Dispute"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Deadly%20Dispute&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Deadly Dispute</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Galvanic%20Blast"
+                          data-card-name="Galvanic Blast"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Galvanic%20Blast&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Galvanic Blast</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Reckoner's%20Bargain"
+                          data-card-name="Reckoner&#39;s Bargain"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Reckoner's%20Bargain&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Reckoner's Bargain</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Toxin%20Analysis"
+                          data-card-name="Toxin Analysis"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Toxin%20Analysis&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Toxin Analysis</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Thoughtcast"
+                          data-card-name="Thoughtcast"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Thoughtcast&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Thoughtcast</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Makeshift%20Munitions"
+                          data-card-name="Makeshift Munitions"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Makeshift%20Munitions&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Makeshift Munitions</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Drossforge%20Bridge"
+                          data-card-name="Drossforge Bridge"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Drossforge%20Bridge&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Drossforge Bridge</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Great%20Furnace"
+                          data-card-name="Great Furnace"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Great%20Furnace&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Great Furnace</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Mistvault%20Bridge"
+                          data-card-name="Mistvault Bridge"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Mistvault%20Bridge&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Mistvault Bridge</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Seat%20of%20the%20Synod"
+                          data-card-name="Seat of the Synod"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Seat%20of%20the%20Synod&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Seat of the Synod</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Silverbluff%20Bridge"
+                          data-card-name="Silverbluff Bridge"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Silverbluff%20Bridge&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Silverbluff Bridge</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Swamp"
+                          data-card-name="Swamp"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Swamp&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Swamp</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Vault%20of%20Whispers"
+                          data-card-name="Vault of Whispers"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Vault%20of%20Whispers&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Vault of Whispers</a>
+                      </li>
+                    
+                  </ul>
+                  <h4>Sideboard</h4>
+                  <ul>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Blue%20Elemental%20Blast"
+                          data-card-name="Blue Elemental Blast"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Blue%20Elemental%20Blast&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Blue Elemental Blast</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Duress"
+                          data-card-name="Duress"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Duress&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Duress</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Extract%20a%20Confession"
+                          data-card-name="Extract a Confession"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Extract%20a%20Confession&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Extract a Confession</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Pyroblast"
+                          data-card-name="Pyroblast"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Pyroblast&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Pyroblast</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Toxin%20Analysis"
+                          data-card-name="Toxin Analysis"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Toxin%20Analysis&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Toxin Analysis</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Krark-Clan%20Shaman"
+                          data-card-name="Krark-Clan Shaman"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Krark-Clan%20Shaman&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Krark-Clan Shaman</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Breath%20Weapon"
+                          data-card-name="Breath Weapon"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Breath%20Weapon&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Breath Weapon</a>
+                      </li>
+                    
+                  </ul>
+                </details>
+              
+            </article>
+          </li>
+        
+          <li class="placement-carousel-slide">
+            
+            
+            <article aria-label="Top 2">
+              
+              
+              
+              
+              
+              
+              <h3>
+                Top 2
+                
+              </h3>
+              
+                
+                  <p class="placement-player">Aleksander Morgała</p>
+                
+                
+                  <p class="placement-deck-name">Dimir Control</p>
+                
+                
+                  <p class="placement-result">3-2</p>
+                
+                <details class="placement-deck">
+                  <summary>Show deck list</summary>
+                  <h4>Deck</h4>
+                  <ul>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Troll%20of%20Khazad-d%C3%BBm"
+                          data-card-name="Troll of Khazad-dûm"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Troll%20of%20Khazad-d%C3%BBm&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Troll of Khazad-dûm</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Campfire"
+                          data-card-name="Campfire"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Campfire&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Campfire</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Agony%20Warp"
+                          data-card-name="Agony Warp"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Agony%20Warp&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Agony Warp</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Dihada's%20Ploy"
+                          data-card-name="Dihada&#39;s Ploy"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Dihada's%20Ploy&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Dihada's Ploy</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Accumulated%20Knowledge"
+                          data-card-name="Accumulated Knowledge"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Accumulated%20Knowledge&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Accumulated Knowledge</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Cast%20Down"
+                          data-card-name="Cast Down"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Cast%20Down&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Cast Down</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Counterspell"
+                          data-card-name="Counterspell"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Counterspell&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Counterspell</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Crypt%20Incursion"
+                          data-card-name="Crypt Incursion"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Crypt%20Incursion&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Crypt Incursion</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Deduce"
+                          data-card-name="Deduce"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Deduce&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Deduce</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Lose%20Focus"
+                          data-card-name="Lose Focus"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Lose%20Focus&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Lose Focus</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Snuff%20Out"
+                          data-card-name="Snuff Out"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Snuff%20Out&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Snuff Out</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Suffocating%20Fumes"
+                          data-card-name="Suffocating Fumes"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Suffocating%20Fumes&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Suffocating Fumes</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Deep%20Analysis"
+                          data-card-name="Deep Analysis"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Deep%20Analysis&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Deep Analysis</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Drown%20in%20Sorrow"
+                          data-card-name="Drown in Sorrow"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Drown%20in%20Sorrow&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Drown in Sorrow</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Extract%20a%20Confession"
+                          data-card-name="Extract a Confession"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Extract%20a%20Confession&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Extract a Confession</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=L%C3%B3rien%20Revealed"
+                          data-card-name="Lórien Revealed"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=L%C3%B3rien%20Revealed&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Lórien Revealed</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Preordain"
+                          data-card-name="Preordain"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Preordain&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Preordain</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Bojuka%20Bog"
+                          data-card-name="Bojuka Bog"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Bojuka%20Bog&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Bojuka Bog</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Desert"
+                          data-card-name="Desert"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Desert&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Desert</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Dimir%20Aqueduct"
+                          data-card-name="Dimir Aqueduct"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Dimir%20Aqueduct&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Dimir Aqueduct</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Ice%20Tunnel"
+                          data-card-name="Ice Tunnel"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Ice%20Tunnel&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Ice Tunnel</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">5x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Island"
+                          data-card-name="Island"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Island&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Island</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Swamp"
+                          data-card-name="Swamp"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Swamp&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Swamp</a>
+                      </li>
+                    
+                  </ul>
+                  <h4>Sideboard</h4>
+                  <ul>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Accursed%20Marauder"
+                          data-card-name="Accursed Marauder"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Accursed%20Marauder&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Accursed Marauder</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Agony%20Warp"
+                          data-card-name="Agony Warp"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Agony%20Warp&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Agony Warp</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Chainer's%20Edict"
+                          data-card-name="Chainer&#39;s Edict"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Chainer's%20Edict&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Chainer's Edict</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Dispel"
+                          data-card-name="Dispel"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Dispel&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Dispel</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Drown%20in%20Sorrow"
+                          data-card-name="Drown in Sorrow"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Drown%20in%20Sorrow&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Drown in Sorrow</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Duress"
+                          data-card-name="Duress"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Duress&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Duress</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Exclude"
+                          data-card-name="Exclude"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Exclude&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Exclude</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Murmuring%20Mystic"
+                          data-card-name="Murmuring Mystic"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Murmuring%20Mystic&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Murmuring Mystic</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Stream%20of%20Thought"
+                          data-card-name="Stream of Thought"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Stream%20of%20Thought&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Stream of Thought</a>
+                      </li>
+                    
+                  </ul>
+                </details>
+              
+            </article>
+          </li>
+        
+          <li class="placement-carousel-slide">
+            
+            
+            <article aria-label="Top 4">
+              
+              
+              
+              
+              
+              
+              <h3>
+                Top 4
+                
+              </h3>
+              
+                
+                  <p class="placement-player">Bartłomiej Kominek</p>
+                
+                
+                  <p class="placement-deck-name">Bogles</p>
+                
+                
+                  <p class="placement-result">3-2</p>
+                
+                <details class="placement-deck">
+                  <summary>Show deck list</summary>
+                  <h4>Deck</h4>
+                  <ul>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Gladecover%20Scout"
+                          data-card-name="Gladecover Scout"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Gladecover%20Scout&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Gladecover Scout</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Silhana%20Ledgewalker"
+                          data-card-name="Silhana Ledgewalker"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Silhana%20Ledgewalker&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Silhana Ledgewalker</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Slippery%20Bogle"
+                          data-card-name="Slippery Bogle"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Slippery%20Bogle&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Slippery Bogle</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Malevolent%20Rumble"
+                          data-card-name="Malevolent Rumble"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Malevolent%20Rumble&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Malevolent Rumble</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Abundant%20Growth"
+                          data-card-name="Abundant Growth"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Abundant%20Growth&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Abundant Growth</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Ancestral%20Mask"
+                          data-card-name="Ancestral Mask"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Ancestral%20Mask&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Ancestral Mask</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Armadillo%20Cloak"
+                          data-card-name="Armadillo Cloak"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Armadillo%20Cloak&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Armadillo Cloak</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Ethereal%20Armor"
+                          data-card-name="Ethereal Armor"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Ethereal%20Armor&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Ethereal Armor</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Rancor"
+                          data-card-name="Rancor"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Rancor&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Rancor</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Sentinel's%20Eyes"
+                          data-card-name="Sentinel&#39;s Eyes"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Sentinel's%20Eyes&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Sentinel's Eyes</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Spider%20Umbra"
+                          data-card-name="Spider Umbra"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Spider%20Umbra&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Spider Umbra</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Spirit%20Link"
+                          data-card-name="Spirit Link"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Spirit%20Link&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Spirit Link</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Utopia%20Sprawl"
+                          data-card-name="Utopia Sprawl"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Utopia%20Sprawl&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Utopia Sprawl</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">10x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Forest"
+                          data-card-name="Forest"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Forest&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Forest</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Plains"
+                          data-card-name="Plains"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Plains&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Plains</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Sheltering%20Landscape"
+                          data-card-name="Sheltering Landscape"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Sheltering%20Landscape&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Sheltering Landscape</a>
+                      </li>
+                    
+                  </ul>
+                  <h4>Sideboard</h4>
+                  <ul>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Aura%20Gnarlid"
+                          data-card-name="Aura Gnarlid"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Aura%20Gnarlid&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Aura Gnarlid</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Ram%20Through"
+                          data-card-name="Ram Through"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Ram%20Through&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Ram Through</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Revoke%20Existence"
+                          data-card-name="Revoke Existence"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Revoke%20Existence&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Revoke Existence</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Spirit%20Link"
+                          data-card-name="Spirit Link"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Spirit%20Link&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Spirit Link</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Tamiyo's%20Safekeeping"
+                          data-card-name="Tamiyo&#39;s Safekeeping"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Tamiyo's%20Safekeeping&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Tamiyo's Safekeeping</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Thraben%20Charm"
+                          data-card-name="Thraben Charm"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Thraben%20Charm&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Thraben Charm</a>
+                      </li>
+                    
+                  </ul>
+                </details>
+              
+            </article>
+          </li>
+        
+          <li class="placement-carousel-slide">
+            
+            
+            <article aria-label="Top 4">
+              
+              
+              
+              
+              
+              
+              <h3>
+                Top 4
+                
+              </h3>
+              
+                
+                  <p class="placement-player">Michał Gadziński</p>
+                
+                
+                  <p class="placement-deck-name">Jund Gardens</p>
+                
+                
+                  <p class="placement-result">2-2</p>
+                
+                <details class="placement-deck">
+                  <summary>Show deck list</summary>
+                  <h4>Deck</h4>
+                  <ul>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Avenging%20Hunter"
+                          data-card-name="Avenging Hunter"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Avenging%20Hunter&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Avenging Hunter</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Crypt%20Rats"
+                          data-card-name="Crypt Rats"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Crypt%20Rats&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Crypt Rats</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Thorn%20of%20the%20Black%20Rose"
+                          data-card-name="Thorn of the Black Rose"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Thorn%20of%20the%20Black%20Rose&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Thorn of the Black Rose</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Troll%20of%20Khazad-d%C3%BBm"
+                          data-card-name="Troll of Khazad-dûm"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Troll%20of%20Khazad-d%C3%BBm&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Troll of Khazad-dûm</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Writhing%20Chrysalis"
+                          data-card-name="Writhing Chrysalis"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Writhing%20Chrysalis&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Writhing Chrysalis</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Blood%20Fountain"
+                          data-card-name="Blood Fountain"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Blood%20Fountain&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Blood Fountain</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Lembas"
+                          data-card-name="Lembas"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Lembas&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Lembas</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Nihil%20Spellbomb"
+                          data-card-name="Nihil Spellbomb"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Nihil%20Spellbomb&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Nihil Spellbomb</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Cast%20Down"
+                          data-card-name="Cast Down"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Cast%20Down&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Cast Down</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Deadly%20Dispute"
+                          data-card-name="Deadly Dispute"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Deadly%20Dispute&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Deadly Dispute</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Defile"
+                          data-card-name="Defile"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Defile&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Defile</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Eviscerator's%20Insight"
+                          data-card-name="Eviscerator&#39;s Insight"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Eviscerator's%20Insight&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Eviscerator's Insight</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Fanatical%20Offering"
+                          data-card-name="Fanatical Offering"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Fanatical%20Offering&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Fanatical Offering</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Shelob's%20Ambush"
+                          data-card-name="Shelob&#39;s Ambush"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Shelob's%20Ambush&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Shelob's Ambush</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Snuff%20Out"
+                          data-card-name="Snuff Out"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Snuff%20Out&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Snuff Out</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Swirling%20Sandstorm"
+                          data-card-name="Swirling Sandstorm"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Swirling%20Sandstorm&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Swirling Sandstorm</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Bojuka%20Bog"
+                          data-card-name="Bojuka Bog"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Bojuka%20Bog&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Bojuka Bog</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Forest"
+                          data-card-name="Forest"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Forest&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Forest</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Geothermal%20Bog"
+                          data-card-name="Geothermal Bog"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Geothermal%20Bog&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Geothermal Bog</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Khalni%20Garden"
+                          data-card-name="Khalni Garden"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Khalni%20Garden&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Khalni Garden</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Mountain"
+                          data-card-name="Mountain"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Mountain&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Mountain</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">7x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Swamp"
+                          data-card-name="Swamp"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Swamp&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Swamp</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Twisted%20Landscape"
+                          data-card-name="Twisted Landscape"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Twisted%20Landscape&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Twisted Landscape</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Witch's%20Cottage"
+                          data-card-name="Witch&#39;s Cottage"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Witch's%20Cottage&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Witch's Cottage</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Woodland%20Chasm"
+                          data-card-name="Woodland Chasm"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Woodland%20Chasm&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Woodland Chasm</a>
+                      </li>
+                    
+                  </ul>
+                  <h4>Sideboard</h4>
+                  <ul>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Ancient%20Grudge"
+                          data-card-name="Ancient Grudge"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Ancient%20Grudge&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Ancient Grudge</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Breath%20Weapon"
+                          data-card-name="Breath Weapon"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Breath%20Weapon&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Breath Weapon</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Deglamer"
+                          data-card-name="Deglamer"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Deglamer&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Deglamer</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Duress"
+                          data-card-name="Duress"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Duress&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Duress</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Fiery%20Cannonade"
+                          data-card-name="Fiery Cannonade"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Fiery%20Cannonade&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Fiery Cannonade</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Gorilla%20Shaman"
+                          data-card-name="Gorilla Shaman"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Gorilla%20Shaman&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Gorilla Shaman</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Tithing%20Blade"
+                          data-card-name="Tithing Blade"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Tithing%20Blade&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Tithing Blade</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Weather%20the%20Storm"
+                          data-card-name="Weather the Storm"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Weather%20the%20Storm&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Weather the Storm</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Wither%20and%20Bloom"
+                          data-card-name="Wither and Bloom"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Wither%20and%20Bloom&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Wither and Bloom</a>
+                      </li>
+                    
+                  </ul>
+                </details>
+              
+            </article>
+          </li>
+        
+          <li class="placement-carousel-slide">
+            
+            
+            <article aria-label="Top 8">
+              
+              
+              
+              
+              
+              
+              <h3>
+                Top 8
+                
+              </h3>
+              
+                
+                  <p class="placement-player">Michał Schmidt</p>
+                
+                
+                  <p class="placement-deck-name">Grixis Affinity</p>
+                
+                
+                  <p class="placement-result">1-2</p>
+                
+                <details class="placement-deck">
+                  <summary>Show deck list</summary>
+                  <h4>Deck</h4>
+                  <ul>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Kenku%20Artificer"
+                          data-card-name="Kenku Artificer"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Kenku%20Artificer&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Kenku Artificer</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Krark-Clan%20Shaman"
+                          data-card-name="Krark-Clan Shaman"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Krark-Clan%20Shaman&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Krark-Clan Shaman</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Myr%20Enforcer"
+                          data-card-name="Myr Enforcer"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Myr%20Enforcer&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Myr Enforcer</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Refurbished%20Familiar"
+                          data-card-name="Refurbished Familiar"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Refurbished%20Familiar&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Refurbished Familiar</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Blood%20Fountain"
+                          data-card-name="Blood Fountain"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Blood%20Fountain&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Blood Fountain</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Candy%20Trail"
+                          data-card-name="Candy Trail"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Candy%20Trail&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Candy Trail</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Ichor%20Wellspring"
+                          data-card-name="Ichor Wellspring"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Ichor%20Wellspring&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Ichor Wellspring</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Nihil%20Spellbomb"
+                          data-card-name="Nihil Spellbomb"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Nihil%20Spellbomb&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Nihil Spellbomb</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Cast%20Down"
+                          data-card-name="Cast Down"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Cast%20Down&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Cast Down</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Deadly%20Dispute"
+                          data-card-name="Deadly Dispute"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Deadly%20Dispute&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Deadly Dispute</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Galvanic%20Blast"
+                          data-card-name="Galvanic Blast"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Galvanic%20Blast&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Galvanic Blast</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Reckoner's%20Bargain"
+                          data-card-name="Reckoner&#39;s Bargain"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Reckoner's%20Bargain&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Reckoner's Bargain</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Toxin%20Analysis"
+                          data-card-name="Toxin Analysis"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Toxin%20Analysis&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Toxin Analysis</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Thoughtcast"
+                          data-card-name="Thoughtcast"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Thoughtcast&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Thoughtcast</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Makeshift%20Munitions"
+                          data-card-name="Makeshift Munitions"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Makeshift%20Munitions&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Makeshift Munitions</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Drossforge%20Bridge"
+                          data-card-name="Drossforge Bridge"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Drossforge%20Bridge&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Drossforge Bridge</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Great%20Furnace"
+                          data-card-name="Great Furnace"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Great%20Furnace&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Great Furnace</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Mistvault%20Bridge"
+                          data-card-name="Mistvault Bridge"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Mistvault%20Bridge&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Mistvault Bridge</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Seat%20of%20the%20Synod"
+                          data-card-name="Seat of the Synod"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Seat%20of%20the%20Synod&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Seat of the Synod</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Silverbluff%20Bridge"
+                          data-card-name="Silverbluff Bridge"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Silverbluff%20Bridge&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Silverbluff Bridge</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Vault%20of%20Whispers"
+                          data-card-name="Vault of Whispers"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Vault%20of%20Whispers&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Vault of Whispers</a>
+                      </li>
+                    
+                  </ul>
+                  <h4>Sideboard</h4>
+                  <ul>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Blue%20Elemental%20Blast"
+                          data-card-name="Blue Elemental Blast"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Blue%20Elemental%20Blast&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Blue Elemental Blast</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Cast%20Down"
+                          data-card-name="Cast Down"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Cast%20Down&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Cast Down</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Debt%20to%20the%20Kami"
+                          data-card-name="Debt to the Kami"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Debt%20to%20the%20Kami&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Debt to the Kami</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Gorilla%20Shaman"
+                          data-card-name="Gorilla Shaman"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Gorilla%20Shaman&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Gorilla Shaman</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Metallic%20Rebuke"
+                          data-card-name="Metallic Rebuke"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Metallic%20Rebuke&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Metallic Rebuke</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Nihil%20Spellbomb"
+                          data-card-name="Nihil Spellbomb"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Nihil%20Spellbomb&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Nihil Spellbomb</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Red%20Elemental%20Blast"
+                          data-card-name="Red Elemental Blast"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Red%20Elemental%20Blast&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Red Elemental Blast</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Toxin%20Analysis"
+                          data-card-name="Toxin Analysis"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Toxin%20Analysis&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Toxin Analysis</a>
+                      </li>
+                    
+                  </ul>
+                </details>
+              
+            </article>
+          </li>
+        
+          <li class="placement-carousel-slide">
+            
+            
+            <article aria-label="Top 8">
+              
+              
+              
+              
+              
+              
+              <h3>
+                Top 8
+                
+              </h3>
+              
+                
+                  <p class="placement-player">Dawid Jagielski</p>
+                
+                
+                  <p class="placement-deck-name">Dimir Terror</p>
+                
+                
+                  <p class="placement-result">1-2</p>
+                
+                <details class="placement-deck">
+                  <summary>Show deck list</summary>
+                  <h4>Deck</h4>
+                  <ul>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Gurmag%20Angler"
+                          data-card-name="Gurmag Angler"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Gurmag%20Angler&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Gurmag Angler</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Sneaky%20Snacker"
+                          data-card-name="Sneaky Snacker"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Sneaky%20Snacker&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Sneaky Snacker</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Tolarian%20Terror"
+                          data-card-name="Tolarian Terror"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Tolarian%20Terror&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Tolarian Terror</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Agony%20Warp"
+                          data-card-name="Agony Warp"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Agony%20Warp&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Agony Warp</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Brainstorm"
+                          data-card-name="Brainstorm"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Brainstorm&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Brainstorm</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Cast%20Down"
+                          data-card-name="Cast Down"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Cast%20Down&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Cast Down</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Counterspell"
+                          data-card-name="Counterspell"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Counterspell&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Counterspell</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Dihada's%20Ploy"
+                          data-card-name="Dihada&#39;s Ploy"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Dihada's%20Ploy&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Dihada's Ploy</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Mental%20Note"
+                          data-card-name="Mental Note"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Mental%20Note&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Mental Note</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Snuff%20Out"
+                          data-card-name="Snuff Out"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Snuff%20Out&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Snuff Out</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Spell%20Pierce"
+                          data-card-name="Spell Pierce"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Spell%20Pierce&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Spell Pierce</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Thought%20Scour"
+                          data-card-name="Thought Scour"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Thought%20Scour&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Thought Scour</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Unexpected%20Fangs"
+                          data-card-name="Unexpected Fangs"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Unexpected%20Fangs&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Unexpected Fangs</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Crawl%20from%20the%20Cellar"
+                          data-card-name="Crawl from the Cellar"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Crawl%20from%20the%20Cellar&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Crawl from the Cellar</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Deep%20Analysis"
+                          data-card-name="Deep Analysis"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Deep%20Analysis&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Deep Analysis</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=L%C3%B3rien%20Revealed"
+                          data-card-name="Lórien Revealed"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=L%C3%B3rien%20Revealed&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Lórien Revealed</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Contaminated%20Aquifer"
+                          data-card-name="Contaminated Aquifer"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Contaminated%20Aquifer&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Contaminated Aquifer</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Ice%20Tunnel"
+                          data-card-name="Ice Tunnel"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Ice%20Tunnel&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Ice Tunnel</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">10x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Island"
+                          data-card-name="Island"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Island&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Island</a>
+                      </li>
+                    
+                  </ul>
+                  <h4>Sideboard</h4>
+                  <ul>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Annul"
+                          data-card-name="Annul"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Annul&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Annul</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Arms%20of%20Hadar"
+                          data-card-name="Arms of Hadar"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Arms%20of%20Hadar&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Arms of Hadar</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Cast%20Down"
+                          data-card-name="Cast Down"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Cast%20Down&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Cast Down</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Dispel"
+                          data-card-name="Dispel"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Dispel&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Dispel</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Extract%20a%20Confession"
+                          data-card-name="Extract a Confession"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Extract%20a%20Confession&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Extract a Confession</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Lose%20Focus"
+                          data-card-name="Lose Focus"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Lose%20Focus&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Lose Focus</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Murmuring%20Mystic"
+                          data-card-name="Murmuring Mystic"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Murmuring%20Mystic&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Murmuring Mystic</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Steel%20Sabotage"
+                          data-card-name="Steel Sabotage"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Steel%20Sabotage&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Steel Sabotage</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Suffocating%20Fumes"
+                          data-card-name="Suffocating Fumes"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Suffocating%20Fumes&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Suffocating Fumes</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Thorn%20of%20the%20Black%20Rose"
+                          data-card-name="Thorn of the Black Rose"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Thorn%20of%20the%20Black%20Rose&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Thorn of the Black Rose</a>
+                      </li>
+                    
+                  </ul>
+                </details>
+              
+            </article>
+          </li>
+        
+          <li class="placement-carousel-slide">
+            
+            
+            <article aria-label="Top 8">
+              
+              
+              
+              
+              
+              
+              <h3>
+                Top 8
+                
+              </h3>
+              
+                
+                  <p class="placement-player">Paweł Ostrowski</p>
+                
+                
+                  <p class="placement-deck-name">Elves</p>
+                
+                
+                  <p class="placement-result">0-2</p>
+                
+                <details class="placement-deck">
+                  <summary>Show deck list</summary>
+                  <h4>Deck</h4>
+                  <ul>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Avenging%20Hunter"
+                          data-card-name="Avenging Hunter"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Avenging%20Hunter&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Avenging Hunter</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Birchlore%20Rangers"
+                          data-card-name="Birchlore Rangers"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Birchlore%20Rangers&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Birchlore Rangers</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Fyndhorn%20Elves"
+                          data-card-name="Fyndhorn Elves"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Fyndhorn%20Elves&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Fyndhorn Elves</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Generous%20Ent"
+                          data-card-name="Generous Ent"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Generous%20Ent&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Generous Ent</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Jaspera%20Sentinel"
+                          data-card-name="Jaspera Sentinel"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Jaspera%20Sentinel&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Jaspera Sentinel</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Llanowar%20Elves"
+                          data-card-name="Llanowar Elves"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Llanowar%20Elves&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Llanowar Elves</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Masked%20Vandal"
+                          data-card-name="Masked Vandal"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Masked%20Vandal&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Masked Vandal</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Nyxborn%20Hydra"
+                          data-card-name="Nyxborn Hydra"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Nyxborn%20Hydra&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Nyxborn Hydra</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Priest%20of%20Titania"
+                          data-card-name="Priest of Titania"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Priest%20of%20Titania&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Priest of Titania</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Quirion%20Ranger"
+                          data-card-name="Quirion Ranger"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Quirion%20Ranger&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Quirion Ranger</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Timberwatch%20Elf"
+                          data-card-name="Timberwatch Elf"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Timberwatch%20Elf&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Timberwatch Elf</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Wellwisher"
+                          data-card-name="Wellwisher"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Wellwisher&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Wellwisher</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Lead%20the%20Stampede"
+                          data-card-name="Lead the Stampede"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Lead%20the%20Stampede&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Lead the Stampede</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Winding%20Way"
+                          data-card-name="Winding Way"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Winding%20Way&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Winding Way</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">13x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Forest"
+                          data-card-name="Forest"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Forest&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Forest</a>
+                      </li>
+                    
+                  </ul>
+                  <h4>Sideboard</h4>
+                  <ul>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Blue%20Elemental%20Blast"
+                          data-card-name="Blue Elemental Blast"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Blue%20Elemental%20Blast&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Blue Elemental Blast</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Coalition%20Honor%20Guard"
+                          data-card-name="Coalition Honor Guard"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Coalition%20Honor%20Guard&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Coalition Honor Guard</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Essence%20Warden"
+                          data-card-name="Essence Warden"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Essence%20Warden&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Essence Warden</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Gorilla%20Shaman"
+                          data-card-name="Gorilla Shaman"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Gorilla%20Shaman&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Gorilla Shaman</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Mesmeric%20Fiend"
+                          data-card-name="Mesmeric Fiend"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Mesmeric%20Fiend&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Mesmeric Fiend</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Vines%20of%20Vastwood"
+                          data-card-name="Vines of Vastwood"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Vines%20of%20Vastwood&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Vines of Vastwood</a>
+                      </li>
+                    
+                  </ul>
+                </details>
+              
+            </article>
+          </li>
+        
+          <li class="placement-carousel-slide">
+            
+            
+            <article aria-label="Top 8">
+              
+              
+              
+              
+              
+              
+              <h3>
+                Top 8
+                
+              </h3>
+              
+                
+                  <p class="placement-player">Kuba Marut</p>
+                
+                
+                  <p class="placement-deck-name">Dredge</p>
+                
+                
+                  <p class="placement-result">0-2</p>
+                
+                <details class="placement-deck">
+                  <summary>Show deck list</summary>
+                  <h4>Deck</h4>
+                  <ul>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Blanchwood%20Prowler"
+                          data-card-name="Blanchwood Prowler"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Blanchwood%20Prowler&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Blanchwood Prowler</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Generous%20Ent"
+                          data-card-name="Generous Ent"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Generous%20Ent&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Generous Ent</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Lotleth%20Giant"
+                          data-card-name="Lotleth Giant"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Lotleth%20Giant&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Lotleth Giant</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Rubblebelt%20Maverick"
+                          data-card-name="Rubblebelt Maverick"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Rubblebelt%20Maverick&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Rubblebelt Maverick</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Satyr%20Wayfinder"
+                          data-card-name="Satyr Wayfinder"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Satyr%20Wayfinder&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Satyr Wayfinder</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Scrapwork%20Mutt"
+                          data-card-name="Scrapwork Mutt"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Scrapwork%20Mutt&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Scrapwork Mutt</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Stinkweed%20Imp"
+                          data-card-name="Stinkweed Imp"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Stinkweed%20Imp&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Stinkweed Imp</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Troll%20of%20Khazad-d%C3%BBm"
+                          data-card-name="Troll of Khazad-dûm"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Troll%20of%20Khazad-d%C3%BBm&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Troll of Khazad-dûm</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Gnaw%20to%20the%20Bone"
+                          data-card-name="Gnaw to the Bone"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Gnaw%20to%20the%20Bone&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Gnaw to the Bone</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Acorn%20Harvest"
+                          data-card-name="Acorn Harvest"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Acorn%20Harvest&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Acorn Harvest</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Dread%20Return"
+                          data-card-name="Dread Return"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Dread%20Return&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Dread Return</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Exhume"
+                          data-card-name="Exhume"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Exhume&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Exhume</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Malevolent%20Rumble"
+                          data-card-name="Malevolent Rumble"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Malevolent%20Rumble&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Malevolent Rumble</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">6x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Forest"
+                          data-card-name="Forest"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Forest&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Forest</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Geothermal%20Bog"
+                          data-card-name="Geothermal Bog"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Geothermal%20Bog&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Geothermal Bog</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Haunted%20Mire"
+                          data-card-name="Haunted Mire"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Haunted%20Mire&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Haunted Mire</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">4x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Swamp"
+                          data-card-name="Swamp"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Swamp&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Swamp</a>
+                      </li>
+                    
+                  </ul>
+                  <h4>Sideboard</h4>
+                  <ul>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Ancient%20Grudge"
+                          data-card-name="Ancient Grudge"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Ancient%20Grudge&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Ancient Grudge</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Coffin%20Purge"
+                          data-card-name="Coffin Purge"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Coffin%20Purge&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Coffin Purge</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Flaring%20Pain"
+                          data-card-name="Flaring Pain"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Flaring%20Pain&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Flaring Pain</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">2x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Gnaw%20to%20the%20Bone"
+                          data-card-name="Gnaw to the Bone"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Gnaw%20to%20the%20Bone&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Gnaw to the Bone</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Masked%20Vandal"
+                          data-card-name="Masked Vandal"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Masked%20Vandal&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Masked Vandal</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">3x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Ray%20of%20Revelation"
+                          data-card-name="Ray of Revelation"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Ray%20of%20Revelation&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Ray of Revelation</a>
+                      </li>
+                    
+                      <li>
+                        <span class="placement-card-count">1x</span>
+                        <a
+                          class="scryfall-card-link"
+                          href="https://scryfall.com/search?q=Rotten%20Reunion"
+                          data-card-name="Rotten Reunion"
+                          data-card-image="https://api.scryfall.com/cards/named?exact=Rotten%20Reunion&amp;format=image"
+                          target="_blank"
+                          rel="noopener noreferrer">Rotten Reunion</a>
+                      </li>
+                    
+                  </ul>
+                </details>
+              
+            </article>
+          </li>
+        
+      </ol>
+      <div class="card-image-preview" id="card-image-preview" aria-hidden="true">
+        <img alt="">
+      </div>
+    </section>
+    <script>
+      document.querySelectorAll(".placement-carousel").forEach(function (carousel) {
+        var track = carousel.querySelector(".placement-carousel-track");
+        var buttons = carousel.querySelectorAll("[data-carousel-direction]");
+        var preview = carousel.querySelector(".card-image-preview");
+        var previewImage = preview.querySelector("img");
+
+        function updateButtons() {
+          buttons.forEach(function (button) {
+            var direction = Number(button.dataset.carouselDirection);
+            button.disabled = direction < 0
+              ? track.scrollLeft <= 1
+              : track.scrollLeft + track.clientWidth >= track.scrollWidth - 1;
+          });
+        }
+
+        buttons.forEach(function (button) {
+          button.addEventListener("click", function () {
+            var slide = track.querySelector(".placement-carousel-slide");
+            var gap = parseFloat(getComputedStyle(track).columnGap) || 0;
+            track.scrollBy({
+              left: Number(button.dataset.carouselDirection) * (slide.offsetWidth + gap)
+            });
+          });
+        });
+
+        track.addEventListener("scroll", updateButtons);
+        window.addEventListener("resize", updateButtons);
+        updateButtons();
+
+        function showCardPreview(link) {
+          if (previewImage.dataset.cardImage !== link.dataset.cardImage) {
+            previewImage.dataset.cardImage = link.dataset.cardImage;
+            previewImage.src = link.dataset.cardImage;
+          }
+          previewImage.alt = link.dataset.cardName;
+          preview.style.display = "block";
+          preview.setAttribute("aria-hidden", "false");
+
+          var bounds = link.getBoundingClientRect();
+          var left = bounds.right + 12;
+          if (left + preview.offsetWidth > window.innerWidth) {
+            left = bounds.left - preview.offsetWidth - 12;
+          }
+          preview.style.left = Math.max(8, Math.min(left, window.innerWidth - preview.offsetWidth - 8)) + "px";
+          preview.style.top = Math.max(8, Math.min(bounds.top, window.innerHeight - preview.offsetHeight - 8)) + "px";
+        }
+
+        function hideCardPreview() {
+          preview.style.display = "none";
+          preview.setAttribute("aria-hidden", "true");
+        }
+
+        carousel.querySelectorAll(".scryfall-card-link").forEach(function (link) {
+          link.addEventListener("mouseenter", function () {
+            showCardPreview(link);
+          });
+          link.addEventListener("mouseleave", hideCardPreview);
+          link.addEventListener("focus", function () {
+            showCardPreview(link);
+          });
+          link.addEventListener("blur", hideCardPreview);
+        });
+      });
+    </script>
   
   
   
-    <p class="empty-state">Archive details for this season have not been added yet.</p>
+    <h2 class="season-section-title">League scores</h2>
+    <div class="spreadsheet-wrapper">
+      <iframe
+        class="spreadsheet-frame"
+        src="https://docs.google.com/spreadsheets/d/1GReyXVb9wsfgATdREdL0GY5O5izwrXtqaUjP0h_OVOk/edit?usp=sharing"
+        title="Autumn 2024 season archive spreadsheet"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+    </div>
   
 </article>
 
