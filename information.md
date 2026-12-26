@@ -8,7 +8,6 @@ permalink: /information/
   <div class="section-heading">
     <p class="section-kicker">League Guide</p>
     <h1 id="info-title">League Information</h1>
-    <p>Szczegóły ligi dodamy przed startem rozgrywek.</p>
   </div>
   <div class="info-grid">
     <article class="info-item">
@@ -33,11 +32,11 @@ permalink: /information/
         <li>Best single-event result.</li>
         <li>A Swiss playoff among the tied players, followed by a double-elimination Top 4.</li>
       </ol>
-      <p><a href="https://drive.google.com/file/d/1wvgQYRqekMCQN6ifAx0NpYPp8jmDtlyV/view?usp=sharing">Regulamin ligi</a></p>
+      <p><a href="https://drive.google.com/file/d/1wvgQYRqekMCQN6ifAx0NpYPp8jmDtlyV/view?usp=sharing">League regulations</a></p>
     </article>
     <article class="info-item">
       <h2>Contact</h2>
-      <p>Informacja o zapisach i kontakcie zostanie uzupełniona.</p>
+      <p><a href="https://www.facebook.com/profile.php?id=61553498927336">Fanpage Facebook</a></p>
     </article>
   </div>
 </section>
