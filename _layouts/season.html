@@ -9,12 +9,12 @@ layout: default
     <h1 id="season-title">{{ page.name }} {{ page.year }}</h1>
     <p>Season archive for the Poznań Pauper League.</p>
   </div>
-  {% if page.photos %}
-    {% if page.photos_note %}
-      <p class="archive-note">{{ page.photos_note | newline_to_br }}</p>
-    {% endif %}
+  {%- if page.photos -%}
+    {%- if page.photos_note -%}
+      <p class="archive-note">{{ page.photos_note | newline_to_br }}{% if page.photos_note_url %} <a href="{{ page.photos_note_url | escape }}" target="_blank" rel="noopener noreferrer">YouTube</a>{% endif %}</p>
+    {%- endif %}
     <section class="season-photo-gallery" aria-labelledby="season-photo-gallery-title">
-      {% if page.show_photo_carousel %}
+      {%- if page.show_photo_carousel -%}
         <div class="season-photo-gallery-heading">
           <h2 id="season-photo-gallery-title" class="season-section-title">Photos</h2>
           <div class="season-photo-carousel-controls">
@@ -22,23 +22,23 @@ layout: default
             <button type="button" data-photo-carousel-direction="1" aria-label="Next photo">→</button>
           </div>
         </div>
-      {% else %}
+      {%- else -%}
         <h2 id="season-photo-gallery-title" class="season-section-title">Photos</h2>
-      {% endif %}
+      {%- endif %}
       <div class="{% if page.show_photo_carousel %}season-photo-carousel-track{% else %}season-photo-grid{% endif %}"{% if page.show_photo_carousel %} aria-label="Season photos"{% endif %}>
-        {% for photo in page.photos %}
+        {%- for photo in page.photos -%}
           <figure class="season-photo{% if page.show_photo_carousel %} season-photo-carousel-slide{% endif %}">
             <a href="{{ photo.src | relative_url }}" target="_blank" rel="noopener noreferrer">
               <img src="{{ photo.src | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async">
             </a>
-            {% if photo.caption %}
+            {%- if photo.caption -%}
               <figcaption>{{ photo.caption }}</figcaption>
-            {% endif %}
+            {%- endif %}
           </figure>
-        {% endfor %}
+        {%- endfor %}
       </div>
     </section>
-    {% if page.show_photo_carousel %}
+    {%- if page.show_photo_carousel %}
       <script>
         document.querySelectorAll(".season-photo-gallery").forEach(function (gallery) {
           var track = gallery.querySelector(".season-photo-carousel-track");
@@ -67,8 +67,8 @@ layout: default
           updateButtons();
         });
       </script>
-    {% endif %}
-  {% endif %}
+    {%- endif %}
+  {%- endif %}
   {% if page.show_placement_carousel %}
     <section class="placement-carousel" aria-labelledby="placement-carousel-title">
       <div class="placement-carousel-heading">
@@ -285,12 +285,33 @@ layout: default
     <div class="spreadsheet-wrapper">
       <iframe
         class="spreadsheet-frame"
-        src="{{ page.spreadsheet_url }}"
+        data-src="{{ page.spreadsheet_url }}"
         title="{{ page.name }} {{ page.year }} season archive spreadsheet"
         loading="lazy"
         allowfullscreen>
       </iframe>
+      <noscript>
+        <p><a href="{{ page.spreadsheet_url }}" target="_blank" rel="noopener noreferrer">Open spreadsheet</a></p>
+      </noscript>
     </div>
+    <script>
+      document.querySelectorAll(".spreadsheet-frame[data-src]").forEach(function (frame) {
+        if (!("IntersectionObserver" in window)) {
+          frame.src = frame.dataset.src;
+          return;
+        }
+
+        var observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              frame.src = frame.dataset.src;
+              observer.disconnect();
+            }
+          });
+        });
+        observer.observe(frame);
+      });
+    </script>
   {% else %}
     <p class="empty-state">Archive details for this season have not been added yet.</p>
   {% endif %}
