@@ -29,8 +29,8 @@ permalink: /standings/
 
   <div class="section-heading" id="metagame-section">
     <h1>Metagame</h1>
-    <p>Covers meetup #1 of current season</p>
-    <p>Date of update - 21/12/2026</p>
+    <p>Covers meetup #2 of current season</p>
+    <p>Date of update - 28/12/2026</p>
   </div>
   <div class="chart-wrapper">
     <iframe
@@ -45,8 +45,8 @@ permalink: /standings/
 
   <div class="section-heading matchups-heading" id="matchups-section">
     <h1 id="matchups-title">Matchups</h1>
-    <p>Covers meetup #1 of current season</p>
-    <p>Date of update - 21/12/2026</p>
+    <p>Covers meetup #2 of current season</p>
+    <p>Date of update - 28/12/2026</p>
   </div>
   <div class="matchups-wrapper">
     <iframe
