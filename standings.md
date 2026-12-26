@@ -82,7 +82,7 @@ permalink: /standings/
   }
 
   .chart-wrapper {
-    width: min(1120px, calc(100vw - 40px));
+    width: min(950px, calc(100vw - 40px));
     margin-left: 50%;
     transform: translateX(-50%);
     overflow: hidden;
@@ -92,8 +92,9 @@ permalink: /standings/
 
   .chart-frame {
     display: block;
-    width: 100%;
+    width: 950px;
     height: 700px;
+    transform-origin: top left;
     overflow: hidden;
     border: 0;
   }
@@ -103,7 +104,7 @@ permalink: /standings/
   }
 
   .matchups-wrapper {
-    width: min(1120px, calc(100vw - 40px));
+    width: min(1000px, calc(100vw - 40px));
     margin-left: 50%;
     transform: translateX(-50%);
     overflow: hidden;
@@ -113,8 +114,9 @@ permalink: /standings/
 
   .matchups-frame {
     display: block;
-    width: 100%;
+    width: 1000px;
     height: 900px;
+    transform-origin: top left;
     overflow: hidden;
     border: 0;
   }
@@ -133,7 +135,7 @@ permalink: /standings/
     }
 
     .matchups-frame {
-      height: 760px;
+      height: 900px;
     }
   }
 
@@ -174,3 +176,23 @@ permalink: /standings/
     scroll-margin-top: 84px;
   }
 </style>
+
+<script>
+  (() => {
+    const charts = [
+      { wrapper: document.querySelector(".chart-wrapper"), frame: document.querySelector(".chart-frame"), width: 950, height: 700 },
+      { wrapper: document.querySelector(".matchups-wrapper"), frame: document.querySelector(".matchups-frame"), width: 1000, height: 900 }
+    ];
+
+    function scaleCharts() {
+      for (const chart of charts) {
+        const scale = Math.min(1, chart.wrapper.clientWidth / chart.width);
+        chart.frame.style.transform = `scale(${scale})`;
+        chart.wrapper.style.height = `${chart.height * scale + 2}px`;
+      }
+    }
+
+    window.addEventListener("resize", scaleCharts);
+    scaleCharts();
+  })();
+</script>

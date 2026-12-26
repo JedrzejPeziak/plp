@@ -4,22 +4,20 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#153554">
-    <title>Standings | Poznańska Liga Paupera</title>
+    <title>Standings | Poznań Pauper League</title>
     <!-- Begin Jekyll SEO tag v2.9.1 -->
-<title>Standings | Poznańska Liga Paupera</title>
+<title>Standings | Poznań Pauper League</title>
 <meta name="generator" content="Jekyll v4.4.1" />
 <meta property="og:title" content="Standings" />
 <meta property="og:locale" content="pl" />
 <meta name="description" content="Informacje o rozgrywkach, wynikach i życiu ligi." />
 <meta name="twitter:description" property="og:description" content="Informacje o rozgrywkach, wynikach i życiu ligi." />
-<link rel="canonical" href="http://localhost:4000/plp/standings/" />
-<meta property="og:url" content="http://localhost:4000/plp/standings/" />
-<meta property="og:site_name" content="Poznańska Liga Paupera" />
+<meta property="og:site_name" content="Poznań Pauper League" />
 <meta property="og:type" content="website" />
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="Standings" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebPage","description":"Informacje o rozgrywkach, wynikach i życiu ligi.","headline":"Standings","url":"http://localhost:4000/plp/standings/"}</script>
+{"@context":"https://schema.org","@type":"WebPage","description":"Informacje o rozgrywkach, wynikach i życiu ligi.","headline":"Standings","url":"/plp/standings/"}</script>
 <!-- End Jekyll SEO tag -->
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,9 +29,9 @@
     <a class="skip-link" href="#main">Przejdź do treści</a>
     <header class="site-header">
       <div class="header-inner">
-        <a class="brand" href="/plp/" aria-label="Poznańska Liga Paupera - strona główna">
+        <a class="brand" href="/plp/" aria-label="Poznań Pauper League - home">
           <img class="brand-mark" src="/plp/assets/images/logo.png" alt="">
-          <span class="brand-name">Poznańska Liga Paupera</span>
+          <span class="brand-name">Poznań Pauper League</span>
         </a>
         <nav class="site-nav" aria-label="Nawigacja główna">
           <a href="/plp/">Home</a>
@@ -66,8 +64,8 @@
 
   <div class="section-heading" id="metagame-section">
     <h1>Metagame</h1>
-    <p>Covers meetup #1 of current season</p>
-    <p>Date of update - 21/12/2026</p>
+    <p>Covers meetup #2 of current season</p>
+    <p>Date of update - 28/12/2026</p>
   </div>
   <div class="chart-wrapper">
     <iframe class="chart-frame" src="/plp/assets/images/meta.html" title="Interaktywny wykres metagame" loading="lazy" scrolling="yes" allowfullscreen="">
@@ -76,8 +74,8 @@
 
   <div class="section-heading matchups-heading" id="matchups-section">
     <h1 id="matchups-title">Matchups</h1>
-    <p>Covers meetup #1 of current season</p>
-    <p>Date of update - 21/12/2026</p>
+    <p>Covers meetup #2 of current season</p>
+    <p>Date of update - 28/12/2026</p>
   </div>
   <div class="matchups-wrapper">
     <iframe class="matchups-frame" src="/plp/assets/images/matchups.html" title="Interaktywna tabela matchupów" loading="lazy" scrolling="yes" allowfullscreen="">
@@ -107,7 +105,7 @@
   }
 
   .chart-wrapper {
-    width: min(1120px, calc(100vw - 40px));
+    width: min(950px, calc(100vw - 40px));
     margin-left: 50%;
     transform: translateX(-50%);
     overflow: hidden;
@@ -117,8 +115,9 @@
 
   .chart-frame {
     display: block;
-    width: 100%;
+    width: 950px;
     height: 700px;
+    transform-origin: top left;
     overflow: hidden;
     border: 0;
   }
@@ -128,7 +127,7 @@
   }
 
   .matchups-wrapper {
-    width: min(1120px, calc(100vw - 40px));
+    width: min(1000px, calc(100vw - 40px));
     margin-left: 50%;
     transform: translateX(-50%);
     overflow: hidden;
@@ -138,8 +137,9 @@
 
   .matchups-frame {
     display: block;
-    width: 100%;
+    width: 1000px;
     height: 900px;
+    transform-origin: top left;
     overflow: hidden;
     border: 0;
   }
@@ -158,7 +158,7 @@
     }
 
     .matchups-frame {
-      height: 760px;
+      height: 900px;
     }
   }
 
@@ -200,12 +200,32 @@
   }
 </style>
 
+<script>
+  (() => {
+    const charts = [
+      { wrapper: document.querySelector(".chart-wrapper"), frame: document.querySelector(".chart-frame"), width: 950, height: 700 },
+      { wrapper: document.querySelector(".matchups-wrapper"), frame: document.querySelector(".matchups-frame"), width: 1000, height: 900 }
+    ];
+
+    function scaleCharts() {
+      for (const chart of charts) {
+        const scale = Math.min(1, chart.wrapper.clientWidth / chart.width);
+        chart.frame.style.transform = `scale(${scale})`;
+        chart.wrapper.style.height = `${chart.height * scale + 2}px`;
+      }
+    }
+
+    window.addEventListener("resize", scaleCharts);
+    scaleCharts();
+  })();
+</script>
+
 
     </main>
 
     <footer class="site-footer">
       <div class="footer-inner">
-        <span>Poznańska Liga Paupera</span>
+        <span>Poznań Pauper League</span>
         <a href="https://www.facebook.com/profile.php?id=61553498927336" target="_blank" rel="noopener noreferrer">Facebook</a>
       </div>
     </footer>
