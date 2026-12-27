@@ -9,6 +9,12 @@ layout: default
     <h1 id="season-title">{{ page.name }} {{ page.year }}</h1>
     <p>Season archive for the Poznań Pauper League.</p>
   </div>
+  <nav class="season-submenu" aria-label="Season sections">
+    {% if page.photos %}<a href="#season-photo-gallery-title">Photos</a>{% endif %}
+    {% if page.show_placement_carousel %}<a href="#placement-carousel-title">Decklists</a>{% endif %}
+    {% if page.metagame_chart %}<a href="#season-metagame-title">League metagame</a>{% endif %}
+    {% if page.spreadsheet_url %}<a href="#league-scores-title">League scores</a>{% endif %}
+  </nav>
   {%- if page.photos -%}
     {%- if page.photos_note -%}
       <p class="archive-note">{{ page.photos_note | newline_to_br }}{% if page.photos_note_url %} <a href="{{ page.photos_note_url | escape }}" target="_blank" rel="noopener noreferrer">YouTube</a>{% endif %}</p>
@@ -273,6 +279,38 @@ layout: default
       });
     </script>
   {% endif %}
+  {% if page.metagame_chart %}
+    <section class="season-metagame" aria-labelledby="season-metagame-title">
+      <h2 id="season-metagame-title" class="season-section-title">League metagame</h2>
+      <div class="season-metagame-chart-wrapper">
+        <iframe
+          class="season-metagame-chart-frame"
+          src="{{ page.metagame_chart | relative_url }}"
+          title="{{ page.name }} {{ page.year }} league metagame pie chart"
+          loading="lazy"
+          scrolling="yes"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+    <script>
+      (function () {
+        var wrapper = document.querySelector(".season-metagame-chart-wrapper");
+        var frame = wrapper.querySelector(".season-metagame-chart-frame");
+        var width = 950;
+        var height = 750;
+
+        function scaleChart() {
+          var scale = Math.min(1, wrapper.clientWidth / width);
+          frame.style.transform = "scale(" + scale + ")";
+          wrapper.style.height = (height * scale + 2) + "px";
+        }
+
+        window.addEventListener("resize", scaleChart);
+        scaleChart();
+      })();
+    </script>
+  {% endif %}
   {% if page.archive_note or page.archive_milestone %}
     <p class="archive-note">
       {% if page.archive_note %}{{ page.archive_note }}{% endif %}
@@ -281,7 +319,7 @@ layout: default
     </p>
   {% endif %}
   {% if page.spreadsheet_url %}
-    <h2 class="season-section-title">League scores</h2>
+    <h2 id="league-scores-title" class="season-section-title">League scores</h2>
     <div class="spreadsheet-wrapper">
       <iframe
         class="spreadsheet-frame"

@@ -17,14 +17,16 @@
 <meta property="og:locale" content="pl" />
 <meta name="description" content="Informacje o rozgrywkach, wynikach i życiu ligi." />
 <meta name="twitter:description" property="og:description" content="Informacje o rozgrywkach, wynikach i życiu ligi." />
+<link rel="canonical" href="http://localhost:4000/plp/history/wiosna-2026/" />
+<meta property="og:url" content="http://localhost:4000/plp/history/wiosna-2026/" />
 <meta property="og:site_name" content="Poznań Pauper League" />
 <meta property="og:type" content="article" />
-<meta property="article:published_time" content="2026-12-26T23:20:16+01:00" />
-<meta property="article:modified_time" content="2026-12-26T23:20:16+01:00" />
+<meta property="article:published_time" content="2026-12-27T16:16:48+01:00" />
+<meta property="article:modified_time" content="2026-12-27T16:16:48+01:00" />
 <meta name="twitter:card" content="summary" />
 <meta name="twitter:title" content="Spring 2026" />
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-12-26T23:20:16+01:00","datePublished":"2026-12-26T23:20:16+01:00","description":"Informacje o rozgrywkach, wynikach i życiu ligi.","headline":"Spring 2026","mainEntityOfPage":{"@type":"WebPage","@id":"/plp/history/wiosna-2026/"},"url":"/plp/history/wiosna-2026/"}</script>
+{"@context":"https://schema.org","@type":"BlogPosting","dateModified":"2026-12-27T16:16:48+01:00","datePublished":"2026-12-27T16:16:48+01:00","description":"Informacje o rozgrywkach, wynikach i życiu ligi.","headline":"Spring 2026","mainEntityOfPage":{"@type":"WebPage","@id":"http://localhost:4000/plp/history/wiosna-2026/"},"url":"http://localhost:4000/plp/history/wiosna-2026/"}</script>
 <!-- End Jekyll SEO tag -->
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -58,6 +60,12 @@
     <h1 id="season-title">Spring 2026</h1>
     <p>Season archive for the Poznań Pauper League.</p>
   </div>
+  <nav class="season-submenu" aria-label="Season sections">
+    <a href="#season-photo-gallery-title">Photos</a>
+    <a href="#placement-carousel-title">Decklists</a>
+    <a href="#season-metagame-title">League metagame</a>
+    <a href="#league-scores-title">League scores</a>
+  </nav>
     <section class="season-photo-gallery" aria-labelledby="season-photo-gallery-title"><div class="season-photo-gallery-heading">
           <h2 id="season-photo-gallery-title" class="season-section-title">Photos</h2>
           <div class="season-photo-carousel-controls">
@@ -2646,8 +2654,40 @@
     </script>
   
   
+    <section class="season-metagame" aria-labelledby="season-metagame-title">
+      <h2 id="season-metagame-title" class="season-section-title">League metagame</h2>
+      <div class="season-metagame-chart-wrapper">
+        <iframe
+          class="season-metagame-chart-frame"
+          src="/plp/assets/images/seasons/spring-2026/meta_piechart.html"
+          title="Spring 2026 league metagame pie chart"
+          loading="lazy"
+          scrolling="yes"
+          allowfullscreen>
+        </iframe>
+      </div>
+    </section>
+    <script>
+      (function () {
+        var wrapper = document.querySelector(".season-metagame-chart-wrapper");
+        var frame = wrapper.querySelector(".season-metagame-chart-frame");
+        var width = 950;
+        var height = 750;
+
+        function scaleChart() {
+          var scale = Math.min(1, wrapper.clientWidth / width);
+          frame.style.transform = "scale(" + scale + ")";
+          wrapper.style.height = (height * scale + 2) + "px";
+        }
+
+        window.addEventListener("resize", scaleChart);
+        scaleChart();
+      })();
+    </script>
   
-    <h2 class="season-section-title">League scores</h2>
+  
+  
+    <h2 id="league-scores-title" class="season-section-title">League scores</h2>
     <div class="spreadsheet-wrapper">
       <iframe
         class="spreadsheet-frame"
