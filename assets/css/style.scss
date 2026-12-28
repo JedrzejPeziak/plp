@@ -890,14 +890,17 @@ a.deck-rental-tile:focus-visible {
 
 @media (max-width: 760px) {
   .header-inner {
+    position: relative;
     min-height: 0;
-    align-items: center;
+    align-items: flex-start;
     flex-direction: column;
     gap: 4px;
     padding: 8px 0;
   }
 
   .brand {
+    min-width: 0;
+    max-width: calc(100% - 70px);
     gap: 8px;
   }
 
@@ -924,9 +927,19 @@ a.deck-rental-tile:focus-visible {
   }
 
   .site-nav .language-toggle {
-    padding-left: 23px;
-    background-position: 3px center;
-    background-size: 15px 10px;
+    position: absolute;
+    top: 12px;
+    right: 0;
+    z-index: 1;
+    display: inline-flex;
+    min-width: 58px;
+    min-height: 32px;
+    align-items: center;
+    justify-content: center;
+    flex: 0 0 auto;
+    padding: 6px 4px 6px 25px;
+    background-position: 5px center;
+    background-size: 16px 11px;
   }
 
   .hero {
