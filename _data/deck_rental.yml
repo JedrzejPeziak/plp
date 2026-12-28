@@ -1,0 +1,38 @@
+# Put deck images in assets/images/deck-rental/ and use paths like
+# /assets/images/deck-rental/deck-01.jpg in the image field.
+- title: Monster Tron
+  image: /assets/images/deck-rental/monstertron.jpg
+  url: https://moxfield.com/decks/iUCxwM3YYky_2Ddkz4jcvA
+- title: Mono Blue Terror
+  image: /assets/images/deck-rental/terror.jpg
+  url: https://moxfield.com/decks/9xkWRga9Ok-nx0KQg_YUjw
+- title: Mono Blue Faeries
+  image: /assets/images/deck-rental/spellstutter.jpg
+  url: https://moxfield.com/decks/NsPt-uQhxkiO1cO7p-Q33Q
+- title: Grixis Affinity
+  image: /assets/images/deck-rental/myr.jpg
+  url: https://moxfield.com/decks/qd8uhZLLwE-5rK42bsSeFA
+- title: Elves
+  image: /assets/images/deck-rental/elf.jpg
+  url: https://moxfield.com/decks/u_khT9Q6o0eS-sTksXUMfQ
+- title: White Weenie
+  image: /assets/images/deck-rental/ww.jpg
+  url: https://moxfield.com/decks/iPYd9yBDs02PvAYJnuwlvw
+- title: Jund Wildfire
+  image: /assets/images/deck-rental/wildfire.jpg
+  url: https://moxfield.com/decks/2jZVteNm8kStomh2x6ujOA
+- title: Bogles
+  image: /assets/images/deck-rental/bogle.jpg
+  url: https://moxfield.com/decks/qeY42IkCPU6cTGdFgZ0LIA
+- title: Mono Red Madness
+  image: /assets/images/deck-rental/gutter.jpg
+  url: https://moxfield.com/decks/OQXwGFIJGE6NH6-gGZyg-Q
+- title: Naya Gates
+  image: /assets/images/deck-rental/sacred.jpg
+  url: https://moxfield.com/decks/_lDGnMUi1EOTS52xF1_mCw
+- title: Mono Red Rally
+  image: /assets/images/deck-rental/rally.jpg
+  url: https://moxfield.com/decks/4s8hNWPL6kq4qHGKR6KvVg
+- title: ""
+  image: ""
+  url: ""

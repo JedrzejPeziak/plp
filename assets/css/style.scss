@@ -789,6 +789,75 @@ a {
   border-radius: 4px;
 }
 
+.deck-rental-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.deck-rental-tile {
+  position: relative;
+  display: flex;
+  aspect-ratio: 4 / 3;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: var(--white);
+  color: var(--ink);
+  text-align: center;
+  text-decoration: none;
+  transition: border-color 150ms ease, transform 150ms ease;
+}
+
+a.deck-rental-tile:hover,
+a.deck-rental-tile:focus-visible {
+  transform: translateY(-2px);
+  border-color: var(--blue);
+}
+
+.deck-rental-tile img {
+  position: absolute;
+  inset: 0;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.deck-rental-title {
+  position: absolute;
+  z-index: 1;
+  inset: auto 0 0;
+  padding: 28px 10px 10px;
+  background: linear-gradient(transparent, rgba(21, 53, 84, 0.94));
+  color: var(--white);
+  font-family: "Barlow Condensed", sans-serif;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.15;
+  text-align: center;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+.deck-rental-placeholder {
+  flex-direction: column;
+  gap: 8px;
+  border-style: dashed;
+  background: #eaf0f5;
+  color: var(--muted);
+}
+
+.deck-rental-placeholder span:first-child {
+  color: var(--blue);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.deck-rental-placeholder span:last-child {
+  font-size: 12px;
+}
+
 @media (max-width: 760px) {
   .header-inner {
     min-height: 0;
@@ -810,15 +879,17 @@ a {
 
   .site-nav {
     width: 100%;
-    justify-content: space-between;
-    flex-wrap: nowrap;
+    justify-content: center;
+    flex-wrap: wrap;
     gap: 0;
   }
 
   .site-nav a {
+    flex: 1 1 30%;
     padding: 6px 2px;
     font-size: 11px;
     white-space: nowrap;
+    text-align: center;
   }
 
   .hero {
@@ -839,6 +910,10 @@ a {
     height: 620px;
   }
 
+  .deck-rental-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
   .season-photo-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -857,6 +932,14 @@ a {
 
   .hero h1 {
     font-size: 50px;
+  }
+
+  .deck-rental-grid {
+    gap: 10px;
+  }
+
+  .deck-rental-tile {
+    min-height: 120px;
   }
 
   .section-heading h2,
