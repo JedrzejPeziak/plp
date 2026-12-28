@@ -13,6 +13,11 @@
   box-sizing: border-box;
 }
 
+html[lang=pl] [lang=en],
+html[lang=en] [lang=pl] {
+  display: none !important;
+}
+
 html {
   scroll-behavior: smooth;
 }
@@ -96,7 +101,8 @@ a {
   gap: 8px;
 }
 
-.site-nav a {
+.site-nav a,
+.site-nav button {
   padding: 9px 11px;
   color: #e4edf5;
   font-size: 13px;
@@ -105,8 +111,32 @@ a {
 }
 
 .site-nav a:hover,
-.site-nav a:focus-visible {
+.site-nav a:focus-visible,
+.site-nav button:hover,
+.site-nav button:focus-visible {
   color: var(--yellow);
+}
+
+.site-nav button {
+  border: 0;
+  background: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.site-nav .language-toggle {
+  padding-left: 34px;
+  background-repeat: no-repeat;
+  background-position: 10px center;
+  background-size: 18px 12px;
+}
+
+.site-nav .language-toggle[data-language-target=en] {
+  background-image: url("../images/flags/union-jack.svg");
+}
+
+.site-nav .language-toggle[data-language-target=pl] {
+  background-image: url("../images/flags/poland.svg");
 }
 
 .site-main {
@@ -877,12 +907,18 @@ a.deck-rental-tile:focus-visible {
     flex-wrap: wrap;
     gap: 0;
   }
-  .site-nav a {
+  .site-nav a,
+  .site-nav button {
     flex: 1 1 30%;
     padding: 6px 2px;
     font-size: 11px;
     white-space: nowrap;
     text-align: center;
+  }
+  .site-nav .language-toggle {
+    padding-left: 23px;
+    background-position: 3px center;
+    background-size: 15px 10px;
   }
   .hero {
     padding: 50px 0;

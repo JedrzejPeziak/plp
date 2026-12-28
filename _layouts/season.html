@@ -3,42 +3,48 @@ layout: default
 ---
 
 <article class="content-section season-archive" aria-labelledby="season-title">
-  <a class="season-back-link" href="{{ '/history/' | relative_url }}">← All seasons</a>
+  <a class="season-back-link" href="{{ '/history/' | relative_url }}">{% include localized-text.html key="season_back_link" %}</a>
   <div class="section-heading">
-    <p class="section-kicker">{% if page.current %}Current season{% else %}Season archive{% endif %}</p>
-    <h1 id="season-title">{{ page.name }} {{ page.year }}</h1>
-    <p>Season archive for the Poznań Pauper League.</p>
+    <p class="section-kicker">{% if page.current %}{% include localized-text.html key="season_current" %}{% else %}{% include localized-text.html key="season_archive" %}{% endif %}</p>
+{% assign season_translation = site.data.translations.seasons[page.name] %}
+    <h1 id="season-title"><span lang="pl">{{ season_translation.pl | escape }} {{ page.year }}</span><span lang="en">{{ season_translation.en | escape }} {{ page.year }}</span></h1>
+    <p>{% include localized-text.html key="season_archive_description" %}</p>
   </div>
-  <nav class="season-submenu" aria-label="Season sections">
-    {% if page.photos %}<a href="#season-photo-gallery-title">Photos</a>{% endif %}
-    {% if page.show_placement_carousel %}<a href="#placement-carousel-title">Decklists</a>{% endif %}
-    {% if page.metagame_chart %}<a href="#season-metagame-title">League metagame</a>{% endif %}
-    {% if page.spreadsheet_url %}<a href="#league-scores-title">League scores</a>{% endif %}
+  <nav class="season-submenu" data-language-aria-pl="{{ site.data.translations.pl.season_sections_aria | escape }}" data-language-aria-en="{{ site.data.translations.en.season_sections_aria | escape }}">
+    {% if page.photos %}<a href="#season-photo-gallery-title">{% include localized-text.html key="photos_section" %}</a>{% endif %}
+    {% if page.show_placement_carousel %}<a href="#placement-carousel-title">{% include localized-text.html key="decklists_section" %}</a>{% endif %}
+    {% if page.metagame_chart %}<a href="#season-metagame-title">{% include localized-text.html key="league_metagame_section" %}</a>{% endif %}
+    {% if page.spreadsheet_url %}<a href="#league-scores-title">{% include localized-text.html key="league_scores_section" %}</a>{% endif %}
   </nav>
   {%- if page.photos -%}
     {%- if page.photos_note -%}
-      <p class="archive-note">{{ page.photos_note | newline_to_br }}{% if page.photos_note_url %} <a href="{{ page.photos_note_url | escape }}" target="_blank" rel="noopener noreferrer">YouTube</a>{% endif %}</p>
+      <p class="archive-note"><span lang="pl">{{ page.photos_note_pl | default: page.photos_note | newline_to_br }}</span><span lang="en">{{ page.photos_note | newline_to_br }}</span>{% if page.photos_note_url %} <a href="{{ page.photos_note_url | escape }}" target="_blank" rel="noopener noreferrer">YouTube</a>{% endif %}</p>
     {%- endif %}
     <section class="season-photo-gallery" aria-labelledby="season-photo-gallery-title">
       {%- if page.show_photo_carousel -%}
         <div class="season-photo-gallery-heading">
-          <h2 id="season-photo-gallery-title" class="season-section-title">Photos</h2>
+          <h2 id="season-photo-gallery-title" class="season-section-title">{% include localized-text.html key="photos_section" %}</h2>
           <div class="season-photo-carousel-controls">
-            <button type="button" data-photo-carousel-direction="-1" aria-label="Previous photo" disabled>←</button>
-            <button type="button" data-photo-carousel-direction="1" aria-label="Next photo">→</button>
+            <button type="button" data-photo-carousel-direction="-1" data-language-aria-pl="{{ site.data.translations.pl.previous_photo | escape }}" data-language-aria-en="{{ site.data.translations.en.previous_photo | escape }}" disabled>←</button>
+            <button type="button" data-photo-carousel-direction="1" data-language-aria-pl="{{ site.data.translations.pl.next_photo | escape }}" data-language-aria-en="{{ site.data.translations.en.next_photo | escape }}">→</button>
           </div>
         </div>
       {%- else -%}
-        <h2 id="season-photo-gallery-title" class="season-section-title">Photos</h2>
+        <h2 id="season-photo-gallery-title" class="season-section-title">{% include localized-text.html key="photos_section" %}</h2>
       {%- endif %}
-      <div class="{% if page.show_photo_carousel %}season-photo-carousel-track{% else %}season-photo-grid{% endif %}"{% if page.show_photo_carousel %} aria-label="Season photos"{% endif %}>
+      <div class="{% if page.show_photo_carousel %}season-photo-carousel-track{% else %}season-photo-grid{% endif %}"{% if page.show_photo_carousel %} data-language-aria-pl="{{ site.data.translations.pl.season_photos_aria | escape }}" data-language-aria-en="{{ site.data.translations.en.season_photos_aria | escape }}"{% endif %}>
         {%- for photo in page.photos -%}
           <figure class="season-photo{% if page.show_photo_carousel %} season-photo-carousel-slide{% endif %}">
             <a href="{{ photo.src | relative_url }}" target="_blank" rel="noopener noreferrer">
-              <img src="{{ photo.src | relative_url }}" alt="{{ photo.alt | escape }}" loading="lazy" decoding="async">
+{% assign photo_alt_en = photo.alt | default: "" %}
+{% assign photo_alt_translation = site.data.translations.photo_captions[photo_alt_en] %}
+{% assign photo_alt_pl = photo_alt_translation.pl | default: photo_alt_en %}
+              <img src="{{ photo.src | relative_url }}" alt="{{ photo_alt_pl | escape }}" data-language-alt-pl="{{ photo_alt_pl | escape }}" data-language-alt-en="{{ photo_alt_en | escape }}" loading="lazy" decoding="async">
             </a>
             {%- if photo.caption -%}
-              <figcaption>{{ photo.caption }}</figcaption>
+{% assign photo_caption_translation = site.data.translations.photo_captions[photo.caption] %}
+{% assign photo_caption_pl = photo_caption_translation.pl | default: photo.caption %}
+              <figcaption><span lang="pl">{{ photo_caption_pl | escape }}</span><span lang="en">{{ photo.caption | escape }}</span></figcaption>
             {%- endif %}
           </figure>
         {%- endfor %}
@@ -78,24 +84,28 @@ layout: default
   {% if page.show_placement_carousel %}
     <section class="placement-carousel" aria-labelledby="placement-carousel-title">
       <div class="placement-carousel-heading">
-        <h2 id="placement-carousel-title">Decklists</h2>
+        <h2 id="placement-carousel-title">{% include localized-text.html key="decklists_section" %}</h2>
         <div class="placement-carousel-controls">
-          <button type="button" data-carousel-direction="-1" aria-label="Previous places" disabled>←</button>
-          <button type="button" data-carousel-direction="1" aria-label="Next places">→</button>
+          <button type="button" data-carousel-direction="-1" data-language-aria-pl="{{ site.data.translations.pl.previous_places | escape }}" data-language-aria-en="{{ site.data.translations.en.previous_places | escape }}" disabled>←</button>
+          <button type="button" data-carousel-direction="1" data-language-aria-pl="{{ site.data.translations.pl.next_places | escape }}" data-language-aria-en="{{ site.data.translations.en.next_places | escape }}">→</button>
         </div>
       </div>
-      <ol class="placement-carousel-track" aria-label="Decklist places">
+      <ol class="placement-carousel-track" data-language-aria-pl="{{ site.data.translations.pl.decklist_places_aria | escape }}" data-language-aria-en="{{ site.data.translations.en.decklist_places_aria | escape }}">
         {% for place in (1..8) %}
           <li class="placement-carousel-slide">
-            {% assign top_label = "Top 8" %}
+{% assign top_label_en = "Top 8" %}
+{% assign top_label_pl = "Top 8" %}
             {% if place == 1 %}
-              {% assign top_label = "Top 1" %}
+{% assign top_label_en = "Top 1" %}
+{% assign top_label_pl = "1. miejsce" %}
             {% elsif place == 2 %}
-              {% assign top_label = "Top 2" %}
+{% assign top_label_en = "Top 2" %}
+{% assign top_label_pl = "2. miejsce" %}
             {% elsif place <= 4 %}
-              {% assign top_label = "Top 4" %}
+{% assign top_label_en = "Top 4" %}
+{% assign top_label_pl = "Top 4" %}
             {% endif %}
-            <article aria-label="{{ top_label }}">
+            <article data-language-aria-pl="{{ top_label_pl }}" data-language-aria-en="{{ top_label_en }}">
               {% assign slide_player = "" %}
               {% assign slide_deck_name = "" %}
               {% assign slide_result = "" %}
@@ -151,7 +161,7 @@ layout: default
                 {% assign slide_sideboard = page.eighth_sideboard %}
               {% endif %}
               <h3>
-                {{ top_label }}
+                <span lang="pl">{{ top_label_pl }}</span><span lang="en">{{ top_label_en }}</span>
                 {% if place == 1 %}
                   <svg class="placement-crown" viewBox="0 0 24 24" aria-hidden="true">
                     <path d="M3 7l4.6 3.4L12 3l4.4 7.4L21 7l-1.6 11H4.6L3 7Z" />
@@ -170,8 +180,8 @@ layout: default
                   <p class="placement-result">{{ slide_result }}</p>
                 {% endif %}
                 <details class="placement-deck">
-                  <summary>Show deck list</summary>
-                  <h4>Deck</h4>
+                  <summary>{% include localized-text.html key="show_decklist" %}</summary>
+                  <h4>{% include localized-text.html key="main_deck" %}</h4>
                   <ul>
                     {% for card in slide_deck %}
                       <li>
@@ -186,7 +196,7 @@ layout: default
                       </li>
                     {% endfor %}
                   </ul>
-                  <h4>Sideboard</h4>
+                  <h4>{% include localized-text.html key="sideboard" %}</h4>
                   <ul>
                     {% for card in slide_sideboard %}
                       <li>
@@ -203,7 +213,7 @@ layout: default
                   </ul>
                 </details>
               {% else %}
-                <p>Lorem ipsum</p>
+                <p>{% include localized-text.html key="placement_data_missing" %}</p>
               {% endif %}
             </article>
           </li>
@@ -281,12 +291,14 @@ layout: default
   {% endif %}
   {% if page.metagame_chart %}
     <section class="season-metagame" aria-labelledby="season-metagame-title">
-      <h2 id="season-metagame-title" class="season-section-title">League metagame</h2>
+      <h2 id="season-metagame-title" class="season-section-title">{% include localized-text.html key="league_metagame_section" %}</h2>
       <div class="season-metagame-chart-wrapper">
         <iframe
           class="season-metagame-chart-frame"
           src="{{ page.metagame_chart | relative_url }}"
-          title="{{ page.name }} {{ page.year }} league metagame pie chart"
+          title="{{ season_translation.pl }} {{ page.year }} — metagame ligi"
+          data-language-title-pl="{{ season_translation.pl }} {{ page.year }} — metagame ligi"
+          data-language-title-en="{{ page.name }} {{ page.year }} league metagame pie chart"
           loading="lazy"
           scrolling="yes"
           allowfullscreen>
@@ -313,23 +325,25 @@ layout: default
   {% endif %}
   {% if page.archive_note or page.archive_milestone %}
     <p class="archive-note">
-      {% if page.archive_note %}{{ page.archive_note }}{% endif %}
+      {% if page.archive_note %}<span lang="pl">{{ page.archive_note_pl | default: page.archive_note | escape }}</span><span lang="en">{{ page.archive_note | escape }}</span>{% endif %}
       {% if page.archive_note and page.archive_milestone %}<br>{% endif %}
-      {% if page.archive_milestone %}{{ page.archive_milestone }}{% endif %}
+      {% if page.archive_milestone %}<span lang="pl">{{ page.archive_milestone_pl | default: page.archive_milestone | escape }}</span><span lang="en">{{ page.archive_milestone | escape }}</span>{% endif %}
     </p>
   {% endif %}
   {% if page.spreadsheet_url %}
-    <h2 id="league-scores-title" class="season-section-title">League scores</h2>
+    <h2 id="league-scores-title" class="season-section-title">{% include localized-text.html key="league_scores_section" %}</h2>
     <div class="spreadsheet-wrapper">
       <iframe
         class="spreadsheet-frame"
         data-src="{{ page.spreadsheet_url }}"
-        title="{{ page.name }} {{ page.year }} season archive spreadsheet"
+        title="{{ season_translation.pl }} {{ page.year }} — arkusz wyników sezonu"
+        data-language-title-pl="{{ season_translation.pl }} {{ page.year }} — arkusz wyników sezonu"
+        data-language-title-en="{{ page.name }} {{ page.year }} {{ site.data.translations.en.season_sheet_title }}"
         loading="lazy"
         allowfullscreen>
       </iframe>
       <noscript>
-        <p><a href="{{ page.spreadsheet_url }}" target="_blank" rel="noopener noreferrer">Open spreadsheet</a></p>
+        <p><a href="{{ page.spreadsheet_url }}" target="_blank" rel="noopener noreferrer">{% include localized-text.html key="open_spreadsheet" %}</a></p>
       </noscript>
     </div>
     <script>
@@ -351,6 +365,6 @@ layout: default
       });
     </script>
   {% else %}
-    <p class="empty-state">Archive details for this season have not been added yet.</p>
+    <p class="empty-state">{% include localized-text.html key="archive_details_missing" %}</p>
   {% endif %}
 </article>

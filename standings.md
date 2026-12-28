@@ -5,21 +5,23 @@ permalink: /standings/
 ---
 
 <section class="content-section" aria-labelledby="standings-title">
-  <nav class="standings-submenu" aria-label="Sekcje strony standings">
-    <a href="#standings-section">Standings</a>
-    <a href="#metagame-section">Metagame</a>
-    <a href="#matchups-section">Matchups</a>
+  <nav class="standings-submenu" data-language-aria-pl="{{ site.data.translations.pl.standings_sections_aria | escape }}" data-language-aria-en="{{ site.data.translations.en.standings_sections_aria | escape }}">
+    <a href="#standings-section">{% include localized-text.html key="standings_section" %}</a>
+    <a href="#metagame-section">{% include localized-text.html key="metagame_section" %}</a>
+    <a href="#matchups-section">{% include localized-text.html key="matchups_section" %}</a>
   </nav>
 
   <div class="section-heading" id="standings-section">
-    <h1 id="standings-title">Standings</h1>
-    <p>Current standings and match results.</p>
+    <h1 id="standings-title">{% include localized-text.html key="standings_title" %}</h1>
+    <p>{% include localized-text.html key="standings_intro" %}</p>
   </div>
   <div class="spreadsheet-wrapper">
     <iframe
       class="spreadsheet-frame"
       src="https://docs.google.com/spreadsheets/d/1X1UJqFy4SGVP24n0-TZy5Jopr-5poTrR6hhjChRSO_0/preview"
       title="Tabela wyników Poznańskiej Ligi Paupera"
+      data-language-title-pl="Tabela wyników Poznańskiej Ligi Paupera"
+      data-language-title-en="Poznań Pauper League standings"
       loading="lazy"
       allowfullscreen>
     </iframe>
@@ -28,15 +30,18 @@ permalink: /standings/
   <br>
 
   <div class="section-heading" id="metagame-section">
-    <h1>Metagame</h1>
-    <p>Covers meetup #1 and #2 of current season</p>
-    <p>Date of update - 28/12/2026</p>
+    <h1>{% include localized-text.html key="metagame_section" %}</h1>
+    <p>{% include localized-text.html key="current_season_meetings" %}</p>
+    <p>{% include localized-text.html key="updated_date" %}</p>
   </div>
   <div class="chart-wrapper">
     <iframe
       class="chart-frame"
       src="{{ '/assets/images/meta.html' | relative_url }}"
       title="Interaktywny wykres metagame"
+      data-language-title-pl="Wykres metagame ligi"
+      data-language-title-en="League metagame chart"
+      data-language-chart
       loading="lazy"
       scrolling="yes"
       allowfullscreen>
@@ -44,15 +49,18 @@ permalink: /standings/
   </div>
 
   <div class="section-heading matchups-heading" id="matchups-section">
-    <h1 id="matchups-title">Matchups</h1>
-    <p>Covers meetup #1 and #2 of current season</p>
-    <p>Date of update - 28/12/2026</p>
+    <h1 id="matchups-title">{% include localized-text.html key="matchups_section" %}</h1>
+    <p>{% include localized-text.html key="current_season_meetings" %}</p>
+    <p>{% include localized-text.html key="updated_date" %}</p>
   </div>
   <div class="matchups-wrapper">
     <iframe
       class="matchups-frame"
       src="{{ '/assets/images/matchups.html' | relative_url }}"
       title="Interaktywna tabela matchupów"
+      data-language-title-pl="Tabela matchupów ligi"
+      data-language-title-en="League matchup table"
+      data-language-chart
       loading="lazy"
       scrolling="yes"
       allowfullscreen>

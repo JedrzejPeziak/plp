@@ -6,9 +6,9 @@ permalink: /deck-rental/
 
 <section class="content-section" aria-labelledby="deck-rental-title">
   <div class="section-heading">
-    <p class="section-kicker">Deck rental</p>
-    <h1 id="deck-rental-title">Deck rental</h1>
-    <p>Choose a deck to view its details.</p>
+    <p class="section-kicker">{% include localized-text.html key="deck_rental_kicker" %}</p>
+    <h1 id="deck-rental-title">{% include localized-text.html key="deck_rental_title" %}</h1>
+    <p>{% include localized-text.html key="deck_rental_intro" %}</p>
   </div>
 
   <div class="deck-rental-grid">
@@ -19,9 +19,10 @@ permalink: /deck-rental/
           <span class="deck-rental-title">{{ deck.title | escape }}</span>
         </a>
       {% elsif deck.title != "" %}
-        <div class="deck-rental-tile deck-rental-placeholder" aria-label="{{ deck.title | escape }} — link wkrótce">
+        <div class="deck-rental-tile deck-rental-placeholder" data-language-aria-pl="{{ deck.title | escape }} — link wkrótce" data-language-aria-en="{{ deck.title | escape }} — link coming soon">
           <span>{{ deck.title | escape }}</span>
-          <span>Link wkrótce</span>
+          <span lang="pl">Link wkrótce</span>
+          <span lang="en">Link coming soon</span>
         </div>
       {% else %}
         <div class="deck-rental-tile deck-rental-placeholder" aria-hidden="true"></div>

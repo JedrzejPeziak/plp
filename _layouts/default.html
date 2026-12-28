@@ -4,6 +4,16 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="theme-color" content="#153554">
+{% assign title_en = page.title | default: site.title %}
+{% assign title_pl = site.data.translations.page_titles[page.title] | default: title_en %}
+{% assign site_name_pl = site.data.translations.pl.league_name | default: site.title %}
+{% assign site_name_en = site.data.translations.en.league_name | default: site.title %}
+{% if page.layout == "season" %}
+{% assign season_translation = site.data.translations.seasons[page.name] %}
+{% assign title_pl = season_translation.pl | append: " " | append: page.year %}
+{% endif %}
+{% assign full_title_pl = title_pl | append: " | " | append: site_name_pl %}
+{% assign full_title_en = title_en | append: " | " | append: site_name_en %}
     {%- if page.layout == "season" %}
     <script>
       if ("scrollRestoration" in window.history) {
@@ -11,28 +21,29 @@
       }
     </script>
     {%- endif %}
-    <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+    <title data-language-title-pl="{{ full_title_pl | escape }}" data-language-title-en="{{ full_title_en | escape }}">{{ full_title_pl | escape }}</title>
     {% seo %}
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
   </head>
-  <body>
-    <a class="skip-link" href="#main">Przejdź do treści</a>
+  <body data-language-description-pl="{{ site.data.translations.pl.site_description | escape }}" data-language-description-en="{{ site.data.translations.en.site_description | escape }}" data-language-site-name-pl="{{ site_name_pl | escape }}" data-language-site-name-en="{{ site_name_en | escape }}">
+    <a class="skip-link" href="#main">{% include localized-text.html key="skip_to_content" %}</a>
     <header class="site-header">
       <div class="header-inner">
-        <a class="brand" href="{{ '/' | relative_url }}" aria-label="Poznań Pauper League - home">
+        <a class="brand" href="{{ '/' | relative_url }}" data-language-aria-pl="{{ site.data.translations.pl.brand_home | escape }}" data-language-aria-en="{{ site.data.translations.en.brand_home | escape }}">
           <img class="brand-mark" src="{{ '/assets/images/logo.png' | relative_url }}" alt="">
-          <span class="brand-name">Poznań Pauper League</span>
+          <span class="brand-name">{% include localized-text.html key="league_name" %}</span>
         </a>
-        <nav class="site-nav" aria-label="Nawigacja główna">
-          <a href="{{ '/' | relative_url }}">Home</a>
-          <a href="{{ '/standings/' | relative_url }}">Standings</a>
-          <a href="{{ '/history/' | relative_url }}">History</a>
-          <a href="{{ '/schedule/' | relative_url }}">Schedule</a>
-          <a href="{{ '/deck-rental/' | relative_url }}">Deck rental</a>
-          <a href="{{ '/information/' | relative_url }}">Information</a>
+        <nav class="site-nav" data-language-aria-pl="{{ site.data.translations.pl.main_navigation | escape }}" data-language-aria-en="{{ site.data.translations.en.main_navigation | escape }}">
+          <a href="{{ '/' | relative_url }}">{% include localized-text.html key="home_nav" %}</a>
+          <a href="{{ '/standings/' | relative_url }}">{% include localized-text.html key="standings_nav" %}</a>
+          <a href="{{ '/history/' | relative_url }}">{% include localized-text.html key="history_nav" %}</a>
+          <a href="{{ '/schedule/' | relative_url }}">{% include localized-text.html key="schedule_nav" %}</a>
+          <a href="{{ '/deck-rental/' | relative_url }}">{% include localized-text.html key="deck_rental_nav" %}</a>
+          <a href="{{ '/information/' | relative_url }}">{% include localized-text.html key="information_nav" %}</a>
+          <button type="button" class="language-toggle" data-language-toggle data-language-aria-pl="{{ site.data.translations.pl.switch_to_english | escape }}" data-language-aria-en="{{ site.data.translations.en.switch_to_polish | escape }}" aria-pressed="false">ENG</button>
         </nav>
       </div>
     </header>
@@ -43,9 +54,10 @@
 
     <footer class="site-footer">
       <div class="footer-inner">
-        <span>Poznań Pauper League</span>
+        <span>{% include localized-text.html key="league_name" %}</span>
         <a href="https://www.facebook.com/profile.php?id=61553498927336" target="_blank" rel="noopener noreferrer">Facebook</a>
       </div>
     </footer>
+    <script src="{{ '/assets/js/language-toggle.js' | relative_url }}"></script>
   </body>
 </html>
